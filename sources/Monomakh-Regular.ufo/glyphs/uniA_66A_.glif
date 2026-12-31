@@ -2,6 +2,7 @@
 <glyph name="uniA66A" format="2">
   <advance width="1082"/>
   <unicode hex="A66A"/>
+  <anchor x="541" y="0" name="SpanningTitlo"/>
   <anchor x="684" y="752" name="CyrMark"/>
   <anchor x="682" y="752" name="TopCap"/>
   <anchor x="1082" y="762" name="DblMark"/>

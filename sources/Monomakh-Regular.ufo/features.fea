@@ -698,6 +698,991 @@ lookup dligDiscretionaryLigaturesforLatin {
     sub \o \e  by \oe;
 } dligDiscretionaryLigaturesforLatin;
 
+lookup TitloFindEnd {
+  lookupflag 0;
+    reversesub [\afii10017 \afii10018 \afii10019 \afii10029 \afii10034 \afii10041 \afii10046 
+	\uniA640 \uniA642 \uniA644 \uniA649 \afii10020 \afii10075 \afii10110 
+	\uni046F \afii10021 \afii10022 \afii10025 \afii10026 \afii10028 
+	\afii10031 \afii10032 \afii10033 \afii10035 \afii10039 \afii10047 
+	\afii10049 \afii10053 \afii10054 \afii10086 \afii10145 \afii10147 
+	\afii10194 \uni0480 \uni0510 \uniA660 \afii10023 \afii10027 \afii10051 
+	\afii10060 \afii10061 \uni0400 \uni040D \uni046E \afii10024 \afii10030 
+	\afii10045 \uni0464 \uni046A \uni04A4 \uniA656 \uniA65E \afii10036 
+	\afii10037 \afii10040 \afii10041.old \afii10148 \afii10194.anchor 
+	\uni0471 \uni047F \uni04C2 \uniA64A \uniA64E \uniA662 \afii10038 
+	\afii10058 \uniA653 \afii10042 \afii10043 \afii10043.modern 
+	\afii10048 \afii10059 \uni0460 \uni0460.alt \uniA654 \uniA65A 
+	\afii10044 \afii10146.low \uni0466 \uniA658 \uniA664 \uniA668 
+	\afii10050 \afii10052 \afii10109 \uni045D \uni0477 \afii10055 
+	\afii10105 \uni1C84 \afii10056 \uniA69C \uniA69D \afii10057 \afii10099 
+	\afii10108 \uni04D1 \uni1C86 \uniA646 \uniA64B.low \afii10062 \uni0476 
+	\afii10065 \afii10066 \afii10067 \afii10077 \afii10080 \afii10082 
+	\afii10087 \afii10089 \afii10094 \afii10097 \afii10101 \uni0511 
+	\uni1C80 \uniA641 \uniA641.short \uniA643 \uniA645 \uniA669 \afii10068 
+	\afii10070 \afii10083 \afii10069 \afii10073 \afii10074 \afii10076 
+	\afii10079 \afii10081 \afii10084 \afii10085 \afii10088 \afii10089.old 
+	\afii10095 \afii10096 \afii10102 \afii10193 \afii10196 \uni0481 
+	\uni1C81 \uni1C83 \uniA655 \uniA661 \afii10071 \afii10098 \afii10072 
+	\afii10078 \afii10106 \afii10107 \afii10194.lowanchor \uni0461 
+	\uni046B \uniA65B \afii10090 \afii10091 \uni0479 \uni047B \uni1C85 
+	\uniA66B \uniA699 \uniA69B \afii10091.modern \uni0469 \uniA651 
+	\uniA651.connecting \uniA653.low \uniA65D \uniA667 \uniA66D 
+	\afii10092 \afii10093 \afii10093.connecting \afii10194.low \uni0465 
+	\uni0467 \uni04A5 \uniA657 \uniA659 \uniA65F \afii10100 \uni0450 
+	\afii10103 \uni1C82 \afii10103.dotaccent \afii10104 
+	\afii10105.dotless \uniA647 \afii10146 \uniA648 \afii10195 \uniA64F 
+	\uniA663 \uniA665 \uni0468 \uni047D \uniA650 \uniA65C \uniA666 \uniA698 
+	\uni046C \uni0478 \uniA64C \uni046D \uni0470 \uni0478.cap \uniA66C 
+	\uni047A \uniA66A \uniA66E \uniA69A \uni047C \uni047E 
+	\uni047E_gravecomb \uni047E_acutecomb \uni04C1 \uni04D0 \uni1C87 
+	\uniA64B \uni1C88 \uniA67F \uniA64D \uniA652 ] [\uniFE2E \uniFE26 ]' [\afii10017 \afii10018 \afii10019 \afii10029 \afii10034 \afii10041 \afii10046 
+	\uniA640 \uniA642 \uniA644 \uniA649 \afii10020 \afii10075 \afii10110 
+	\uni046F \afii10021 \afii10022 \afii10025 \afii10026 \afii10028 
+	\afii10031 \afii10032 \afii10033 \afii10035 \afii10039 \afii10047 
+	\afii10049 \afii10053 \afii10054 \afii10086 \afii10145 \afii10147 
+	\afii10194 \uni0480 \uni0510 \uniA660 \afii10023 \afii10027 \afii10051 
+	\afii10060 \afii10061 \uni0400 \uni040D \uni046E \afii10024 \afii10030 
+	\afii10045 \uni0464 \uni046A \uni04A4 \uniA656 \uniA65E \afii10036 
+	\afii10037 \afii10040 \afii10041.old \afii10148 \afii10194.anchor 
+	\uni0471 \uni047F \uni04C2 \uniA64A \uniA64E \uniA662 \afii10038 
+	\afii10058 \uniA653 \afii10042 \afii10043 \afii10043.modern 
+	\afii10048 \afii10059 \uni0460 \uni0460.alt \uniA654 \uniA65A 
+	\afii10044 \afii10146.low \uni0466 \uniA658 \uniA664 \uniA668 
+	\afii10050 \afii10052 \afii10109 \uni045D \uni0477 \afii10055 
+	\afii10105 \uni1C84 \afii10056 \uniA69C \uniA69D \afii10057 \afii10099 
+	\afii10108 \uni04D1 \uni1C86 \uniA646 \uniA64B.low \afii10062 \uni0476 
+	\afii10065 \afii10066 \afii10067 \afii10077 \afii10080 \afii10082 
+	\afii10087 \afii10089 \afii10094 \afii10097 \afii10101 \uni0511 
+	\uni1C80 \uniA641 \uniA641.short \uniA643 \uniA645 \uniA669 \afii10068 
+	\afii10070 \afii10083 \afii10069 \afii10073 \afii10074 \afii10076 
+	\afii10079 \afii10081 \afii10084 \afii10085 \afii10088 \afii10089.old 
+	\afii10095 \afii10096 \afii10102 \afii10193 \afii10196 \uni0481 
+	\uni1C81 \uni1C83 \uniA655 \uniA661 \afii10071 \afii10098 \afii10072 
+	\afii10078 \afii10106 \afii10107 \afii10194.lowanchor \uni0461 
+	\uni046B \uniA65B \afii10090 \afii10091 \uni0479 \uni047B \uni1C85 
+	\uniA66B \uniA699 \uniA69B \afii10091.modern \uni0469 \uniA651 
+	\uniA651.connecting \uniA653.low \uniA65D \uniA667 \uniA66D 
+	\afii10092 \afii10093 \afii10093.connecting \afii10194.low \uni0465 
+	\uni0467 \uni04A5 \uniA657 \uniA659 \uniA65F \afii10100 \uni0450 
+	\afii10103 \uni1C82 \afii10103.dotaccent \afii10104 
+	\afii10105.dotless \uniA647 \afii10146 \uniA648 \afii10195 \uniA64F 
+	\uniA663 \uniA665 \uni0468 \uni047D \uniA650 \uniA65C \uniA666 \uniA698 
+	\uni046C \uni0478 \uniA64C \uni046D \uni0470 \uni0478.cap \uniA66C 
+	\uni047A \uniA66A \uniA66E \uniA69A \uni047C \uni047E 
+	\uni047E_gravecomb \uni047E_acutecomb \uni04C1 \uni04D0 \uni1C87 
+	\uniA64B \uni1C88 \uniA67F \uniA64D \uniA652 ] [\uniFE26.titloPending \uniFE2F ]  by [\uniFE2E.titloActive \uniFE26.titloPending ];
+    reversesub [\afii10017 \afii10018 \afii10019 \afii10029 \afii10034 \afii10041 \afii10046 
+	\uniA640 \uniA642 \uniA644 \uniA649 \afii10020 \afii10075 \afii10110 
+	\uni046F \afii10021 \afii10022 \afii10025 \afii10026 \afii10028 
+	\afii10031 \afii10032 \afii10033 \afii10035 \afii10039 \afii10047 
+	\afii10049 \afii10053 \afii10054 \afii10086 \afii10145 \afii10147 
+	\afii10194 \uni0480 \uni0510 \uniA660 \afii10023 \afii10027 \afii10051 
+	\afii10060 \afii10061 \uni0400 \uni040D \uni046E \afii10024 \afii10030 
+	\afii10045 \uni0464 \uni046A \uni04A4 \uniA656 \uniA65E \afii10036 
+	\afii10037 \afii10040 \afii10041.old \afii10148 \afii10194.anchor 
+	\uni0471 \uni047F \uni04C2 \uniA64A \uniA64E \uniA662 \afii10038 
+	\afii10058 \uniA653 \afii10042 \afii10043 \afii10043.modern 
+	\afii10048 \afii10059 \uni0460 \uni0460.alt \uniA654 \uniA65A 
+	\afii10044 \afii10146.low \uni0466 \uniA658 \uniA664 \uniA668 
+	\afii10050 \afii10052 \afii10109 \uni045D \uni0477 \afii10055 
+	\afii10105 \uni1C84 \afii10056 \uniA69C \uniA69D \afii10057 \afii10099 
+	\afii10108 \uni04D1 \uni1C86 \uniA646 \uniA64B.low \afii10062 \uni0476 
+	\afii10065 \afii10066 \afii10067 \afii10077 \afii10080 \afii10082 
+	\afii10087 \afii10089 \afii10094 \afii10097 \afii10101 \uni0511 
+	\uni1C80 \uniA641 \uniA641.short \uniA643 \uniA645 \uniA669 \afii10068 
+	\afii10070 \afii10083 \afii10069 \afii10073 \afii10074 \afii10076 
+	\afii10079 \afii10081 \afii10084 \afii10085 \afii10088 \afii10089.old 
+	\afii10095 \afii10096 \afii10102 \afii10193 \afii10196 \uni0481 
+	\uni1C81 \uni1C83 \uniA655 \uniA661 \afii10071 \afii10098 \afii10072 
+	\afii10078 \afii10106 \afii10107 \afii10194.lowanchor \uni0461 
+	\uni046B \uniA65B \afii10090 \afii10091 \uni0479 \uni047B \uni1C85 
+	\uniA66B \uniA699 \uniA69B \afii10091.modern \uni0469 \uniA651 
+	\uniA651.connecting \uniA653.low \uniA65D \uniA667 \uniA66D 
+	\afii10092 \afii10093 \afii10093.connecting \afii10194.low \uni0465 
+	\uni0467 \uni04A5 \uniA657 \uniA659 \uniA65F \afii10100 \uni0450 
+	\afii10103 \uni1C82 \afii10103.dotaccent \afii10104 
+	\afii10105.dotless \uniA647 \afii10146 \uniA648 \afii10195 \uniA64F 
+	\uniA663 \uniA665 \uni0468 \uni047D \uniA650 \uniA65C \uniA666 \uniA698 
+	\uni046C \uni0478 \uniA64C \uni046D \uni0470 \uni0478.cap \uniA66C 
+	\uni047A \uniA66A \uniA66E \uniA69A \uni047C \uni047E 
+	\uni047E_gravecomb \uni047E_acutecomb \uni04C1 \uni04D0 \uni1C87 
+	\uniA64B \uni1C88 \uniA67F \uniA64D \uniA652 ] [\uniFE2E \uniFE26 ]' [\afii10017 \afii10022 \afii10026 \afii10032 \afii10037 \afii10044 \afii10045 
+	\afii10046 \afii10047 \afii10048 \afii10049 \afii10053 \afii10055 
+	\afii10065 \afii10070 \afii10074 \afii10080 \afii10085 \afii10092 
+	\afii10093 \afii10093.connecting \afii10094 \afii10095 \afii10096 
+	\afii10097 \afii10101 \afii10103 \afii10103.dotaccent \afii10104 
+	\afii10146 \afii10146.low \afii10148 \afii10194 \afii10194.anchor 
+	\afii10194.low \afii10194.lowanchor \afii10196 \uni0460 \uni0460.alt 
+	\uni0461 \uni0464 \uni0465 \uni0466 \uni0467 \uni0468 \uni0469 \uni046A 
+	\uni046B \uni046C \uni046D \uni0478 \uni0478.cap \uni0479 \uni047A 
+	\uni047B \uniA64A \uniA64B \uniA64B.low \uniA64C \uniA64D \uniA650 
+	\uniA651 \uniA651.connecting \uniA656 \uniA657 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE26.titloPending \uniFE2F ]  by [\uniFE2E.titloActive \uniFE26.titloPending ];
+    reversesub [\afii10017 \afii10022 \afii10026 \afii10032 \afii10037 \afii10044 \afii10045 
+	\afii10046 \afii10047 \afii10048 \afii10049 \afii10053 \afii10055 
+	\afii10065 \afii10070 \afii10074 \afii10080 \afii10085 \afii10092 
+	\afii10093 \afii10093.connecting \afii10094 \afii10095 \afii10096 
+	\afii10097 \afii10101 \afii10103 \afii10103.dotaccent \afii10104 
+	\afii10146 \afii10146.low \afii10148 \afii10194 \afii10194.anchor 
+	\afii10194.low \afii10194.lowanchor \afii10196 \uni0460 \uni0460.alt 
+	\uni0461 \uni0464 \uni0465 \uni0466 \uni0467 \uni0468 \uni0469 \uni046A 
+	\uni046B \uni046C \uni046D \uni0478 \uni0478.cap \uni0479 \uni047A 
+	\uni047B \uniA64A \uniA64B \uniA64B.low \uniA64C \uniA64D \uniA650 
+	\uniA651 \uniA651.connecting \uniA656 \uniA657 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E \uniFE26 ]' [\afii10017 \afii10018 \afii10019 \afii10029 \afii10034 \afii10041 \afii10046 
+	\uniA640 \uniA642 \uniA644 \uniA649 \afii10020 \afii10075 \afii10110 
+	\uni046F \afii10021 \afii10022 \afii10025 \afii10026 \afii10028 
+	\afii10031 \afii10032 \afii10033 \afii10035 \afii10039 \afii10047 
+	\afii10049 \afii10053 \afii10054 \afii10086 \afii10145 \afii10147 
+	\afii10194 \uni0480 \uni0510 \uniA660 \afii10023 \afii10027 \afii10051 
+	\afii10060 \afii10061 \uni0400 \uni040D \uni046E \afii10024 \afii10030 
+	\afii10045 \uni0464 \uni046A \uni04A4 \uniA656 \uniA65E \afii10036 
+	\afii10037 \afii10040 \afii10041.old \afii10148 \afii10194.anchor 
+	\uni0471 \uni047F \uni04C2 \uniA64A \uniA64E \uniA662 \afii10038 
+	\afii10058 \uniA653 \afii10042 \afii10043 \afii10043.modern 
+	\afii10048 \afii10059 \uni0460 \uni0460.alt \uniA654 \uniA65A 
+	\afii10044 \afii10146.low \uni0466 \uniA658 \uniA664 \uniA668 
+	\afii10050 \afii10052 \afii10109 \uni045D \uni0477 \afii10055 
+	\afii10105 \uni1C84 \afii10056 \uniA69C \uniA69D \afii10057 \afii10099 
+	\afii10108 \uni04D1 \uni1C86 \uniA646 \uniA64B.low \afii10062 \uni0476 
+	\afii10065 \afii10066 \afii10067 \afii10077 \afii10080 \afii10082 
+	\afii10087 \afii10089 \afii10094 \afii10097 \afii10101 \uni0511 
+	\uni1C80 \uniA641 \uniA641.short \uniA643 \uniA645 \uniA669 \afii10068 
+	\afii10070 \afii10083 \afii10069 \afii10073 \afii10074 \afii10076 
+	\afii10079 \afii10081 \afii10084 \afii10085 \afii10088 \afii10089.old 
+	\afii10095 \afii10096 \afii10102 \afii10193 \afii10196 \uni0481 
+	\uni1C81 \uni1C83 \uniA655 \uniA661 \afii10071 \afii10098 \afii10072 
+	\afii10078 \afii10106 \afii10107 \afii10194.lowanchor \uni0461 
+	\uni046B \uniA65B \afii10090 \afii10091 \uni0479 \uni047B \uni1C85 
+	\uniA66B \uniA699 \uniA69B \afii10091.modern \uni0469 \uniA651 
+	\uniA651.connecting \uniA653.low \uniA65D \uniA667 \uniA66D 
+	\afii10092 \afii10093 \afii10093.connecting \afii10194.low \uni0465 
+	\uni0467 \uni04A5 \uniA657 \uniA659 \uniA65F \afii10100 \uni0450 
+	\afii10103 \uni1C82 \afii10103.dotaccent \afii10104 
+	\afii10105.dotless \uniA647 \afii10146 \uniA648 \afii10195 \uniA64F 
+	\uniA663 \uniA665 \uni0468 \uni047D \uniA650 \uniA65C \uniA666 \uniA698 
+	\uni046C \uni0478 \uniA64C \uni046D \uni0470 \uni0478.cap \uniA66C 
+	\uni047A \uniA66A \uniA66E \uniA69A \uni047C \uni047E 
+	\uni047E_gravecomb \uni047E_acutecomb \uni04C1 \uni04D0 \uni1C87 
+	\uniA64B \uni1C88 \uniA67F \uniA64D \uniA652 ] [\uniFE26.titloPending \uniFE2F ]  by [\uniFE2E.titloActive \uniFE26.titloPending ];
+    reversesub [\afii10017 \afii10022 \afii10026 \afii10032 \afii10037 \afii10044 \afii10045 
+	\afii10046 \afii10047 \afii10048 \afii10049 \afii10053 \afii10055 
+	\afii10065 \afii10070 \afii10074 \afii10080 \afii10085 \afii10092 
+	\afii10093 \afii10093.connecting \afii10094 \afii10095 \afii10096 
+	\afii10097 \afii10101 \afii10103 \afii10103.dotaccent \afii10104 
+	\afii10146 \afii10146.low \afii10148 \afii10194 \afii10194.anchor 
+	\afii10194.low \afii10194.lowanchor \afii10196 \uni0460 \uni0460.alt 
+	\uni0461 \uni0464 \uni0465 \uni0466 \uni0467 \uni0468 \uni0469 \uni046A 
+	\uni046B \uni046C \uni046D \uni0478 \uni0478.cap \uni0479 \uni047A 
+	\uni047B \uniA64A \uniA64B \uniA64B.low \uniA64C \uniA64D \uniA650 
+	\uniA651 \uniA651.connecting \uniA656 \uniA657 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E \uniFE26 ]' [\afii10017 \afii10022 \afii10026 \afii10032 \afii10037 \afii10044 \afii10045 
+	\afii10046 \afii10047 \afii10048 \afii10049 \afii10053 \afii10055 
+	\afii10065 \afii10070 \afii10074 \afii10080 \afii10085 \afii10092 
+	\afii10093 \afii10093.connecting \afii10094 \afii10095 \afii10096 
+	\afii10097 \afii10101 \afii10103 \afii10103.dotaccent \afii10104 
+	\afii10146 \afii10146.low \afii10148 \afii10194 \afii10194.anchor 
+	\afii10194.low \afii10194.lowanchor \afii10196 \uni0460 \uni0460.alt 
+	\uni0461 \uni0464 \uni0465 \uni0466 \uni0467 \uni0468 \uni0469 \uni046A 
+	\uni046B \uni046C \uni046D \uni0478 \uni0478.cap \uni0479 \uni047A 
+	\uni047B \uniA64A \uniA64B \uniA64B.low \uniA64C \uniA64D \uniA650 
+	\uniA651 \uniA651.connecting \uniA656 \uniA657 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE26.titloPending \uniFE2F ]  by [\uniFE2E.titloActive \uniFE26.titloPending ];
+} TitloFindEnd;
+
+lookup TitloActivate {
+  lookupflag 0;
+    sub \uniFE2F by \uniFE2F.titloActive ;
+    sub \uniFE26.titloPending by \uniFE26.titloActive ;
+} TitloActivate;
+
+lookup TitloFindStart {
+  lookupflag 0;
+    sub [\uniFE2E.titloActive \uniFE26.titloActive ] [\afii10017 \afii10018 \afii10019 \afii10029 \afii10034 \afii10041 \afii10046 
+	\uniA640 \uniA642 \uniA644 \uniA649 \afii10020 \afii10075 \afii10110 
+	\uni046F \afii10021 \afii10022 \afii10025 \afii10026 \afii10028 
+	\afii10031 \afii10032 \afii10033 \afii10035 \afii10039 \afii10047 
+	\afii10049 \afii10053 \afii10054 \afii10086 \afii10145 \afii10147 
+	\afii10194 \uni0480 \uni0510 \uniA660 \afii10023 \afii10027 \afii10051 
+	\afii10060 \afii10061 \uni0400 \uni040D \uni046E \afii10024 \afii10030 
+	\afii10045 \uni0464 \uni046A \uni04A4 \uniA656 \uniA65E \afii10036 
+	\afii10037 \afii10040 \afii10041.old \afii10148 \afii10194.anchor 
+	\uni0471 \uni047F \uni04C2 \uniA64A \uniA64E \uniA662 \afii10038 
+	\afii10058 \uniA653 \afii10042 \afii10043 \afii10043.modern 
+	\afii10048 \afii10059 \uni0460 \uni0460.alt \uniA654 \uniA65A 
+	\afii10044 \afii10146.low \uni0466 \uniA658 \uniA664 \uniA668 
+	\afii10050 \afii10052 \afii10109 \uni045D \uni0477 \afii10055 
+	\afii10105 \uni1C84 \afii10056 \uniA69C \uniA69D \afii10057 \afii10099 
+	\afii10108 \uni04D1 \uni1C86 \uniA646 \uniA64B.low \afii10062 \uni0476 
+	\afii10065 \afii10066 \afii10067 \afii10077 \afii10080 \afii10082 
+	\afii10087 \afii10089 \afii10094 \afii10097 \afii10101 \uni0511 
+	\uni1C80 \uniA641 \uniA641.short \uniA643 \uniA645 \uniA669 \afii10068 
+	\afii10070 \afii10083 \afii10069 \afii10073 \afii10074 \afii10076 
+	\afii10079 \afii10081 \afii10084 \afii10085 \afii10088 \afii10089.old 
+	\afii10095 \afii10096 \afii10102 \afii10193 \afii10196 \uni0481 
+	\uni1C81 \uni1C83 \uniA655 \uniA661 \afii10071 \afii10098 \afii10072 
+	\afii10078 \afii10106 \afii10107 \afii10194.lowanchor \uni0461 
+	\uni046B \uniA65B \afii10090 \afii10091 \uni0479 \uni047B \uni1C85 
+	\uniA66B \uniA699 \uniA69B \afii10091.modern \uni0469 \uniA651 
+	\uniA651.connecting \uniA653.low \uniA65D \uniA667 \uniA66D 
+	\afii10092 \afii10093 \afii10093.connecting \afii10194.low \uni0465 
+	\uni0467 \uni04A5 \uniA657 \uniA659 \uniA65F \afii10100 \uni0450 
+	\afii10103 \uni1C82 \afii10103.dotaccent \afii10104 
+	\afii10105.dotless \uniA647 \afii10146 \uniA648 \afii10195 \uniA64F 
+	\uniA663 \uniA665 \uni0468 \uni047D \uniA650 \uniA65C \uniA666 \uniA698 
+	\uni046C \uni0478 \uniA64C \uni046D \uni0470 \uni0478.cap \uniA66C 
+	\uni047A \uniA66A \uniA66E \uniA69A \uni047C \uni047E 
+	\uni047E_gravecomb \uni047E_acutecomb \uni04C1 \uni04D0 \uni1C87 
+	\uniA64B \uni1C88 \uniA67F \uniA64D \uniA652 ] [\uniFE26.titloPending \uniFE2F ]'lookup TitloActivate  ;
+    sub [\uniFE2E.titloActive \uniFE26.titloActive ] [\afii10017 \afii10022 \afii10026 \afii10032 \afii10037 \afii10044 \afii10045 
+	\afii10046 \afii10047 \afii10048 \afii10049 \afii10053 \afii10055 
+	\afii10065 \afii10070 \afii10074 \afii10080 \afii10085 \afii10092 
+	\afii10093 \afii10093.connecting \afii10094 \afii10095 \afii10096 
+	\afii10097 \afii10101 \afii10103 \afii10103.dotaccent \afii10104 
+	\afii10146 \afii10146.low \afii10148 \afii10194 \afii10194.anchor 
+	\afii10194.low \afii10194.lowanchor \afii10196 \uni0460 \uni0460.alt 
+	\uni0461 \uni0464 \uni0465 \uni0466 \uni0467 \uni0468 \uni0469 \uni046A 
+	\uni046B \uni046C \uni046D \uni0478 \uni0478.cap \uni0479 \uni047A 
+	\uni047B \uniA64A \uniA64B \uniA64B.low \uniA64C \uniA64D \uniA650 
+	\uniA651 \uniA651.connecting \uniA656 \uniA657 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE26.titloPending \uniFE2F ]'lookup TitloActivate  ;
+} TitloFindStart;
+
+lookup TitloRestore {
+  lookupflag 0;
+    sub \uniFE26.titloPending by \uniFE26 ;
+} TitloRestore;
+
+lookup TitloFit320h1080 {
+  lookupflag 0;
+    sub \uniFE2E.titloActive by \uniFE2E.titlo320h1080 ;
+    sub \uniFE26.titloActive by \uniFE26.titlo320h1080 ;
+    sub \uniFE2F.titloActive by \uniFE2F.titlo320h1080 ;
+} TitloFit320h1080;
+
+lookup TitloFit384h1080 {
+  lookupflag 0;
+    sub \uniFE2E.titloActive by \uniFE2E.titlo384h1080 ;
+    sub \uniFE26.titloActive by \uniFE26.titlo384h1080 ;
+    sub \uniFE2F.titloActive by \uniFE2F.titlo384h1080 ;
+} TitloFit384h1080;
+
+lookup TitloFit448h1080 {
+  lookupflag 0;
+    sub \uniFE2E.titloActive by \uniFE2E.titlo448h1080 ;
+    sub \uniFE26.titloActive by \uniFE26.titlo448h1080 ;
+    sub \uniFE2F.titloActive by \uniFE2F.titlo448h1080 ;
+} TitloFit448h1080;
+
+lookup TitloFit512h1080 {
+  lookupflag 0;
+    sub \uniFE2E.titloActive by \uniFE2E.titlo512h1080 ;
+    sub \uniFE26.titloActive by \uniFE26.titlo512h1080 ;
+    sub \uniFE2F.titloActive by \uniFE2F.titlo512h1080 ;
+} TitloFit512h1080;
+
+lookup TitloFit576h1080 {
+  lookupflag 0;
+    sub \uniFE2E.titloActive by \uniFE2E.titlo576h1080 ;
+    sub \uniFE26.titloActive by \uniFE26.titlo576h1080 ;
+    sub \uniFE2F.titloActive by \uniFE2F.titlo576h1080 ;
+} TitloFit576h1080;
+
+lookup TitloFit640h1080 {
+  lookupflag 0;
+    sub \uniFE2E.titloActive by \uniFE2E.titlo640h1080 ;
+    sub \uniFE26.titloActive by \uniFE26.titlo640h1080 ;
+    sub \uniFE2F.titloActive by \uniFE2F.titlo640h1080 ;
+} TitloFit640h1080;
+
+lookup TitloFit704h1080 {
+  lookupflag 0;
+    sub \uniFE2E.titloActive by \uniFE2E.titlo704h1080 ;
+    sub \uniFE26.titloActive by \uniFE26.titlo704h1080 ;
+    sub \uniFE2F.titloActive by \uniFE2F.titlo704h1080 ;
+} TitloFit704h1080;
+
+lookup TitloFit768h1080 {
+  lookupflag 0;
+    sub \uniFE2E.titloActive by \uniFE2E.titlo768h1080 ;
+    sub \uniFE26.titloActive by \uniFE26.titlo768h1080 ;
+    sub \uniFE2F.titloActive by \uniFE2F.titlo768h1080 ;
+} TitloFit768h1080;
+
+lookup TitloFit832h1080 {
+  lookupflag 0;
+    sub \uniFE2E.titloActive by \uniFE2E.titlo832h1080 ;
+    sub \uniFE26.titloActive by \uniFE26.titlo832h1080 ;
+    sub \uniFE2F.titloActive by \uniFE2F.titlo832h1080 ;
+} TitloFit832h1080;
+
+lookup TitloFit896h1080 {
+  lookupflag 0;
+    sub \uniFE2E.titloActive by \uniFE2E.titlo896h1080 ;
+    sub \uniFE26.titloActive by \uniFE26.titlo896h1080 ;
+    sub \uniFE2F.titloActive by \uniFE2F.titlo896h1080 ;
+} TitloFit896h1080;
+
+lookup TitloFit960h1080 {
+  lookupflag 0;
+    sub \uniFE2E.titloActive by \uniFE2E.titlo960h1080 ;
+    sub \uniFE26.titloActive by \uniFE26.titlo960h1080 ;
+    sub \uniFE2F.titloActive by \uniFE2F.titlo960h1080 ;
+} TitloFit960h1080;
+
+lookup TitloFit1024h1080 {
+  lookupflag 0;
+    sub \uniFE2E.titloActive by \uniFE2E.titlo1024h1080 ;
+    sub \uniFE26.titloActive by \uniFE26.titlo1024h1080 ;
+    sub \uniFE2F.titloActive by \uniFE2F.titlo1024h1080 ;
+} TitloFit1024h1080;
+
+lookup TitloFit1088h1080 {
+  lookupflag 0;
+    sub \uniFE2E.titloActive by \uniFE2E.titlo1088h1080 ;
+    sub \uniFE26.titloActive by \uniFE26.titlo1088h1080 ;
+    sub \uniFE2F.titloActive by \uniFE2F.titlo1088h1080 ;
+} TitloFit1088h1080;
+
+lookup TitloFit1216h1080 {
+  lookupflag 0;
+    sub \uniFE2E.titloActive by \uniFE2E.titlo1216h1080 ;
+    sub \uniFE26.titloActive by \uniFE26.titlo1216h1080 ;
+    sub \uniFE2F.titloActive by \uniFE2F.titlo1216h1080 ;
+} TitloFit1216h1080;
+
+lookup TitloFit {
+  lookupflag 0;
+    sub [\afii10103 \uni1C82 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo320h637 
+	\uniFE26.titlo320h637 \uniFE2F.titlo320h637 ];
+    sub [\afii10103 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit320h1080  ;
+    sub [\afii10103.dotaccent \afii10104 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit320h1080  ;
+    sub [\uni1C88 \uniA67F ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit320h1080  ;
+    sub [\afii10103.dotaccent \afii10104 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo320h875 
+	\uniFE26.titlo320h875 \uniFE2F.titlo320h875 ];
+    sub [\afii10105.dotless \uniA647 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo384h637 
+	\uniFE26.titlo384h637 \uniFE2F.titlo384h637 ];
+    sub [\afii10055 \afii10105 \uni1C84 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo384h875 
+	\uniFE26.titlo384h875 \uniFE2F.titlo384h875 ];
+    sub [\afii10055 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit384h1080  ;
+    sub [\afii10056 \uniA69C \uniA69D ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit384h1080  ;
+    sub [\afii10068 \afii10070 \afii10083 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo448h637 
+	\uniFE26.titlo448h637 \uniFE2F.titlo448h637 ];
+    sub [\afii10070 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit448h1080  ;
+    sub [\afii10100 \uni0450 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit448h1080  ;
+    sub [\afii10071 \afii10098 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo448h875 
+	\uniFE26.titlo448h875 \uniFE2F.titlo448h875 ];
+    sub [\afii10065 \afii10066 \afii10067 \afii10077 \afii10080 \afii10082 \afii10087 
+	\afii10089 \afii10094 \afii10097 \afii10101 \uni0511 \uni1C80 \uniA641 
+	\uniA641.short \uniA643 \uniA645 \uniA669 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo512h637 
+	\uniFE26.titlo512h637 \uniFE2F.titlo512h637 ];
+    sub [\afii10065 \afii10080 \afii10094 \afii10097 \afii10101 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit512h1080  ;
+    sub [\uniA64B.low ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit512h1080  ;
+    sub [\uni1C87 \uniA64B ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit512h1080  ;
+    sub [\uniA64B ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit512h1080  ;
+    sub [\afii10057 \afii10099 \afii10108 \uni04D1 \uni1C86 \uniA646 \uniA64B.low ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo512h875 
+	\uniFE26.titlo512h875 \uniFE2F.titlo512h875 ];
+    sub [\afii10069 \afii10073 \afii10074 \afii10076 \afii10079 \afii10081 \afii10084 
+	\afii10085 \afii10088 \afii10089.old \afii10095 \afii10096 \afii10102 
+	\afii10193 \afii10196 \uni0481 \uni1C81 \uni1C83 \uniA655 \uniA661 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo576h637 
+	\uniFE26.titlo576h637 \uniFE2F.titlo576h637 ];
+    sub [\afii10074 \afii10085 \afii10095 \afii10096 \afii10196 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit576h1080  ;
+    sub [\afii10050 \afii10052 \afii10109 \uni045D \uni0477 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit576h1080  ;
+    sub [\afii10020 \afii10075 \afii10110 \uni046F ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo576h875 
+	\uniFE26.titlo576h875 \uniFE2F.titlo576h875 ];
+    sub [\afii10195 \uniA64F \uniA663 \uniA665 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo640h637 
+	\uniFE26.titlo640h637 \uniFE2F.titlo640h637 ];
+    sub [\afii10017 \afii10018 \afii10019 \afii10029 \afii10034 \afii10041 \afii10046 
+	\uniA640 \uniA642 \uniA644 \uniA649 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo640h875 
+	\uniFE26.titlo640h875 \uniFE2F.titlo640h875 ];
+    sub [\afii10017 \afii10046 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit640h1080  ;
+    sub [\uni04D0 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit640h1080  ;
+    sub [\afii10092 \afii10093 \afii10093.connecting \afii10194.low \uni0465 \uni0467 
+	\uni04A5 \uniA657 \uniA659 \uniA65F ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo704h637 
+	\uniFE26.titlo704h637 \uniFE2F.titlo704h637 ];
+    sub [\afii10092 \afii10093 \afii10093.connecting \afii10194.low \uni0465 \uni0467 
+	\uniA657 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit704h1080  ;
+    sub [\afii10022 \afii10026 \afii10032 \afii10047 \afii10049 \afii10053 \afii10194 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit704h1080  ;
+    sub [\afii10023 \afii10027 \afii10051 \afii10060 \afii10061 \uni0400 \uni040D 
+	\uni046E ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit704h1080  ;
+    sub [\afii10021 \afii10022 \afii10025 \afii10026 \afii10028 \afii10031 \afii10032 
+	\afii10033 \afii10035 \afii10039 \afii10047 \afii10049 \afii10053 
+	\afii10054 \afii10086 \afii10145 \afii10147 \afii10194 \uni0480 
+	\uni0510 \uniA660 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo704h875 
+	\uniFE26.titlo704h875 \uniFE2F.titlo704h875 ];
+    sub [\afii10072 \afii10078 \afii10106 \afii10107 \afii10194.lowanchor \uni0461 
+	\uni046B \uniA65B ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo768h637 
+	\uniFE26.titlo768h637 \uniFE2F.titlo768h637 ];
+    sub [\afii10194.lowanchor \uni0461 \uni046B ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit768h1080  ;
+    sub [\afii10037 \afii10148 \afii10194.anchor \uniA64A ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit768h1080  ;
+    sub [\afii10062 \uni0476 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit768h1080  ;
+    sub [\afii10036 \afii10037 \afii10040 \afii10041.old \afii10148 \afii10194.anchor 
+	\uni0471 \uni047F \uni04C2 \uniA64A \uniA64E \uniA662 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo768h875 
+	\uniFE26.titlo768h875 \uniFE2F.titlo768h875 ];
+    sub [\afii10090 \afii10091 \uni0479 \uni047B \uni1C85 \uniA66B \uniA699 \uniA69B ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo832h637 
+	\uniFE26.titlo832h637 \uniFE2F.titlo832h637 ];
+    sub [\uni0479 \uni047B ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit832h1080  ;
+    sub [\afii10044 \afii10146.low \uni0466 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit832h1080  ;
+    sub [\afii10146 \uniA648 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit832h1080  ;
+    sub [\afii10146 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit832h1080  ;
+    sub [\afii10044 \afii10146.low \uni0466 \uniA658 \uniA664 \uniA668 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo832h875 
+	\uniFE26.titlo832h875 \uniFE2F.titlo832h875 ];
+    sub [\afii10091.modern \uni0469 \uniA651 \uniA651.connecting \uniA653.low \uniA65D 
+	\uniA667 \uniA66D ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo896h637 
+	\uniFE26.titlo896h637 \uniFE2F.titlo896h637 ];
+    sub [\uni0469 \uniA651 \uniA651.connecting ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit896h1080  ;
+    sub [\uni0470 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit896h1080  ;
+    sub [\afii10038 \afii10058 \uniA653 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo896h875 
+	\uniFE26.titlo896h875 \uniFE2F.titlo896h875 ];
+    sub [\uni046D ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo960h637 
+	\uniFE26.titlo960h637 \uniFE2F.titlo960h637 ];
+    sub [\uni046D ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit960h1080  ;
+    sub [\afii10045 \uni0464 \uni046A \uniA656 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit960h1080  ;
+    sub [\uni047E_acutecomb \uni04C1 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit960h1080  ;
+    sub [\afii10024 \afii10030 \afii10045 \uni0464 \uni046A \uni04A4 \uniA656 \uniA65E ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo960h875 
+	\uniFE26.titlo960h875 \uniFE2F.titlo960h875 ];
+    sub [\uniA64D ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo1024h637 
+	\uniFE26.titlo1024h637 \uniFE2F.titlo1024h637 ];
+    sub [\uniA64D ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit1024h1080  ;
+    sub [\afii10048 \uni0460 \uni0460.alt ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit1024h1080  ;
+    sub [\uni047E \uni047E_gravecomb ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit1024h1080  ;
+    sub [\afii10042 \afii10043 \afii10043.modern \afii10048 \afii10059 \uni0460 
+	\uni0460.alt \uniA654 \uniA65A ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo1024h875 
+	\uniFE26.titlo1024h875 \uniFE2F.titlo1024h875 ];
+    sub [\uni047A \uniA66A \uniA66E \uniA69A ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo1088h875 
+	\uniFE26.titlo1088h875 \uniFE2F.titlo1088h875 ];
+    sub [\uni047A ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit1088h1080  ;
+    sub [\uniA652 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit1088h1080  ;
+    sub [\uni0468 \uni047D \uniA650 \uniA65C \uniA666 \uniA698 ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo1152h875 
+	\uniFE26.titlo1152h875 \uniFE2F.titlo1152h875 ];
+    sub [\uni0468 \uniA650 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo1152h1080 
+	\uniFE26.titlo1152h1080 \uniFE2F.titlo1152h1080 ];
+    sub [\uni046C \uni0478 \uniA64C ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo1216h875 
+	\uniFE26.titlo1216h875 \uniFE2F.titlo1216h875 ];
+    sub [\uni046C \uni0478 \uniA64C ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit1216h1080  ;
+    sub [\uni047C ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'lookup TitloFit1216h1080  ;
+    sub [\uni0478.cap \uniA66C ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo1344h875 
+	\uniFE26.titlo1344h875 \uniFE2F.titlo1344h875 ];
+    sub [\uni0478.cap ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE2E.titloActive \uniFE26.titloActive \uniFE2F.titloActive ]'  by [\uniFE2E.titlo1344h1080 
+	\uniFE26.titlo1344h1080 \uniFE2F.titlo1344h1080 ];
+} TitloFit;
+
+lookup TitloBackward {
+  lookupflag 0;
+    reversesub [\uniFE2E.titlo320h637 \uniFE26.titlo320h637 \uniFE2E.titlo320h875 
+	\uniFE26.titlo320h875 \uniFE2E.titlo384h637 \uniFE26.titlo384h637 
+	\uniFE2E.titlo384h875 \uniFE26.titlo384h875 \uniFE2E.titlo448h637 
+	\uniFE26.titlo448h637 \uniFE2E.titlo448h875 \uniFE26.titlo448h875 
+	\uniFE2E.titlo512h637 \uniFE26.titlo512h637 \uniFE2E.titlo512h875 
+	\uniFE26.titlo512h875 \uniFE2E.titlo576h637 \uniFE26.titlo576h637 
+	\uniFE2E.titlo576h875 \uniFE26.titlo576h875 \uniFE2E.titlo640h637 
+	\uniFE26.titlo640h637 \uniFE2E.titlo640h875 \uniFE26.titlo640h875 
+	\uniFE2E.titlo704h637 \uniFE26.titlo704h637 \uniFE2E.titlo704h875 
+	\uniFE26.titlo704h875 \uniFE2E.titlo768h637 \uniFE26.titlo768h637 
+	\uniFE2E.titlo768h875 \uniFE26.titlo768h875 \uniFE2E.titlo832h637 
+	\uniFE26.titlo832h637 \uniFE2E.titlo832h875 \uniFE26.titlo832h875 
+	\uniFE2E.titlo896h637 \uniFE26.titlo896h637 \uniFE2E.titlo896h875 
+	\uniFE26.titlo896h875 \uniFE2E.titlo960h637 \uniFE26.titlo960h637 
+	\uniFE2E.titlo960h875 \uniFE26.titlo960h875 \uniFE2E.titlo1024h637 
+	\uniFE26.titlo1024h637 \uniFE2E.titlo1024h875 
+	\uniFE26.titlo1024h875 \uniFE2E.titlo1088h875 
+	\uniFE26.titlo1088h875 \uniFE2E.titlo1152h875 
+	\uniFE26.titlo1152h875 \uniFE2E.titlo1216h875 
+	\uniFE26.titlo1216h875 \uniFE2E.titlo1344h875 
+	\uniFE26.titlo1344h875 ]' [\afii10017 \afii10018 \afii10019 \afii10029 \afii10034 \afii10041 \afii10046 
+	\uniA640 \uniA642 \uniA644 \uniA649 \afii10020 \afii10075 \afii10110 
+	\uni046F \afii10021 \afii10022 \afii10025 \afii10026 \afii10028 
+	\afii10031 \afii10032 \afii10033 \afii10035 \afii10039 \afii10047 
+	\afii10049 \afii10053 \afii10054 \afii10086 \afii10145 \afii10147 
+	\afii10194 \uni0480 \uni0510 \uniA660 \afii10023 \afii10027 \afii10051 
+	\afii10060 \afii10061 \uni0400 \uni040D \uni046E \afii10024 \afii10030 
+	\afii10045 \uni0464 \uni046A \uni04A4 \uniA656 \uniA65E \afii10036 
+	\afii10037 \afii10040 \afii10041.old \afii10148 \afii10194.anchor 
+	\uni0471 \uni047F \uni04C2 \uniA64A \uniA64E \uniA662 \afii10038 
+	\afii10058 \uniA653 \afii10042 \afii10043 \afii10043.modern 
+	\afii10048 \afii10059 \uni0460 \uni0460.alt \uniA654 \uniA65A 
+	\afii10044 \afii10146.low \uni0466 \uniA658 \uniA664 \uniA668 
+	\afii10050 \afii10052 \afii10109 \uni045D \uni0477 \afii10055 
+	\afii10105 \uni1C84 \afii10056 \uniA69C \uniA69D \afii10057 \afii10099 
+	\afii10108 \uni04D1 \uni1C86 \uniA646 \uniA64B.low \afii10062 \uni0476 
+	\afii10065 \afii10066 \afii10067 \afii10077 \afii10080 \afii10082 
+	\afii10087 \afii10089 \afii10094 \afii10097 \afii10101 \uni0511 
+	\uni1C80 \uniA641 \uniA641.short \uniA643 \uniA645 \uniA669 \afii10068 
+	\afii10070 \afii10083 \afii10069 \afii10073 \afii10074 \afii10076 
+	\afii10079 \afii10081 \afii10084 \afii10085 \afii10088 \afii10089.old 
+	\afii10095 \afii10096 \afii10102 \afii10193 \afii10196 \uni0481 
+	\uni1C81 \uni1C83 \uniA655 \uniA661 \afii10071 \afii10098 \afii10072 
+	\afii10078 \afii10106 \afii10107 \afii10194.lowanchor \uni0461 
+	\uni046B \uniA65B \afii10090 \afii10091 \uni0479 \uni047B \uni1C85 
+	\uniA66B \uniA699 \uniA69B \afii10091.modern \uni0469 \uniA651 
+	\uniA651.connecting \uniA653.low \uniA65D \uniA667 \uniA66D 
+	\afii10092 \afii10093 \afii10093.connecting \afii10194.low \uni0465 
+	\uni0467 \uni04A5 \uniA657 \uniA659 \uniA65F \afii10100 \uni0450 
+	\afii10103 \uni1C82 \afii10103.dotaccent \afii10104 
+	\afii10105.dotless \uniA647 \afii10146 \uniA648 \afii10195 \uniA64F 
+	\uniA663 \uniA665 \uni0468 \uni047D \uniA650 \uniA65C \uniA666 \uniA698 
+	\uni046C \uni0478 \uniA64C \uni046D \uni0470 \uni0478.cap \uniA66C 
+	\uni047A \uniA66A \uniA66E \uniA69A \uni047C \uni047E 
+	\uni047E_gravecomb \uni047E_acutecomb \uni04C1 \uni04D0 \uni1C87 
+	\uniA64B \uni1C88 \uniA67F \uniA64D \uniA652 ] [\uniFE26.titlo320h1080 \uniFE2F.titlo320h1080 \uniFE26.titlo384h1080 
+	\uniFE2F.titlo384h1080 \uniFE26.titlo448h1080 
+	\uniFE2F.titlo448h1080 \uniFE26.titlo512h1080 
+	\uniFE2F.titlo512h1080 \uniFE26.titlo576h1080 
+	\uniFE2F.titlo576h1080 \uniFE26.titlo640h1080 
+	\uniFE2F.titlo640h1080 \uniFE26.titlo704h1080 
+	\uniFE2F.titlo704h1080 \uniFE26.titlo768h1080 
+	\uniFE2F.titlo768h1080 \uniFE26.titlo832h1080 
+	\uniFE2F.titlo832h1080 \uniFE26.titlo896h1080 
+	\uniFE2F.titlo896h1080 \uniFE26.titlo960h1080 
+	\uniFE2F.titlo960h1080 \uniFE26.titlo1024h1080 
+	\uniFE2F.titlo1024h1080 \uniFE26.titlo1088h1080 
+	\uniFE2F.titlo1088h1080 \uniFE26.titlo1152h1080 
+	\uniFE2F.titlo1152h1080 \uniFE26.titlo1216h1080 
+	\uniFE2F.titlo1216h1080 \uniFE26.titlo1344h1080 
+	\uniFE2F.titlo1344h1080 ]  by [\uniFE2E.titlo320h1080 \uniFE26.titlo320h1080 \uniFE2E.titlo320h1080 
+	\uniFE26.titlo320h1080 \uniFE2E.titlo384h1080 
+	\uniFE26.titlo384h1080 \uniFE2E.titlo384h1080 
+	\uniFE26.titlo384h1080 \uniFE2E.titlo448h1080 
+	\uniFE26.titlo448h1080 \uniFE2E.titlo448h1080 
+	\uniFE26.titlo448h1080 \uniFE2E.titlo512h1080 
+	\uniFE26.titlo512h1080 \uniFE2E.titlo512h1080 
+	\uniFE26.titlo512h1080 \uniFE2E.titlo576h1080 
+	\uniFE26.titlo576h1080 \uniFE2E.titlo576h1080 
+	\uniFE26.titlo576h1080 \uniFE2E.titlo640h1080 
+	\uniFE26.titlo640h1080 \uniFE2E.titlo640h1080 
+	\uniFE26.titlo640h1080 \uniFE2E.titlo704h1080 
+	\uniFE26.titlo704h1080 \uniFE2E.titlo704h1080 
+	\uniFE26.titlo704h1080 \uniFE2E.titlo768h1080 
+	\uniFE26.titlo768h1080 \uniFE2E.titlo768h1080 
+	\uniFE26.titlo768h1080 \uniFE2E.titlo832h1080 
+	\uniFE26.titlo832h1080 \uniFE2E.titlo832h1080 
+	\uniFE26.titlo832h1080 \uniFE2E.titlo896h1080 
+	\uniFE26.titlo896h1080 \uniFE2E.titlo896h1080 
+	\uniFE26.titlo896h1080 \uniFE2E.titlo960h1080 
+	\uniFE26.titlo960h1080 \uniFE2E.titlo960h1080 
+	\uniFE26.titlo960h1080 \uniFE2E.titlo1024h1080 
+	\uniFE26.titlo1024h1080 \uniFE2E.titlo1024h1080 
+	\uniFE26.titlo1024h1080 \uniFE2E.titlo1088h1080 
+	\uniFE26.titlo1088h1080 \uniFE2E.titlo1152h1080 
+	\uniFE26.titlo1152h1080 \uniFE2E.titlo1216h1080 
+	\uniFE26.titlo1216h1080 \uniFE2E.titlo1344h1080 
+	\uniFE26.titlo1344h1080 ];
+    reversesub [\uniFE2E.titlo320h637 \uniFE26.titlo320h637 \uniFE2E.titlo320h875 
+	\uniFE26.titlo320h875 \uniFE2E.titlo384h637 \uniFE26.titlo384h637 
+	\uniFE2E.titlo384h875 \uniFE26.titlo384h875 \uniFE2E.titlo448h637 
+	\uniFE26.titlo448h637 \uniFE2E.titlo448h875 \uniFE26.titlo448h875 
+	\uniFE2E.titlo512h637 \uniFE26.titlo512h637 \uniFE2E.titlo512h875 
+	\uniFE26.titlo512h875 \uniFE2E.titlo576h637 \uniFE26.titlo576h637 
+	\uniFE2E.titlo576h875 \uniFE26.titlo576h875 \uniFE2E.titlo640h637 
+	\uniFE26.titlo640h637 \uniFE2E.titlo640h875 \uniFE26.titlo640h875 
+	\uniFE2E.titlo704h637 \uniFE26.titlo704h637 \uniFE2E.titlo704h875 
+	\uniFE26.titlo704h875 \uniFE2E.titlo768h637 \uniFE26.titlo768h637 
+	\uniFE2E.titlo768h875 \uniFE26.titlo768h875 \uniFE2E.titlo832h637 
+	\uniFE26.titlo832h637 \uniFE2E.titlo832h875 \uniFE26.titlo832h875 
+	\uniFE2E.titlo896h637 \uniFE26.titlo896h637 \uniFE2E.titlo896h875 
+	\uniFE26.titlo896h875 \uniFE2E.titlo960h637 \uniFE26.titlo960h637 
+	\uniFE2E.titlo960h875 \uniFE26.titlo960h875 \uniFE2E.titlo1024h637 
+	\uniFE26.titlo1024h637 \uniFE2E.titlo1024h875 
+	\uniFE26.titlo1024h875 \uniFE2E.titlo1088h875 
+	\uniFE26.titlo1088h875 \uniFE2E.titlo1152h875 
+	\uniFE26.titlo1152h875 \uniFE2E.titlo1216h875 
+	\uniFE26.titlo1216h875 \uniFE2E.titlo1344h875 
+	\uniFE26.titlo1344h875 ]' [\afii10017 \afii10022 \afii10026 \afii10032 \afii10037 \afii10044 \afii10045 
+	\afii10046 \afii10047 \afii10048 \afii10049 \afii10053 \afii10055 
+	\afii10065 \afii10070 \afii10074 \afii10080 \afii10085 \afii10092 
+	\afii10093 \afii10093.connecting \afii10094 \afii10095 \afii10096 
+	\afii10097 \afii10101 \afii10103 \afii10103.dotaccent \afii10104 
+	\afii10146 \afii10146.low \afii10148 \afii10194 \afii10194.anchor 
+	\afii10194.low \afii10194.lowanchor \afii10196 \uni0460 \uni0460.alt 
+	\uni0461 \uni0464 \uni0465 \uni0466 \uni0467 \uni0468 \uni0469 \uni046A 
+	\uni046B \uni046C \uni046D \uni0478 \uni0478.cap \uni0479 \uni047A 
+	\uni047B \uniA64A \uniA64B \uniA64B.low \uniA64C \uniA64D \uniA650 
+	\uniA651 \uniA651.connecting \uniA656 \uniA657 ] [\acutecomb \acutecomb.cap \acutecomb.high \gravecomb \gravecomb.cap \uni0311 
+	\uni0311.cap \uni0485 \uni0485.cap \uni0485_acutecomb 
+	\uni0485_acutecomb.cap \uni0485_gravecomb \uni0485_gravecomb.cap 
+	\uni0486 \uni0486.cap \uni0486_acutecomb \uni0486_acutecomb.cap 
+	\uni0486_gravecomb \uni0486_gravecomb.cap ] [\uniFE26.titlo320h1080 \uniFE2F.titlo320h1080 \uniFE26.titlo384h1080 
+	\uniFE2F.titlo384h1080 \uniFE26.titlo448h1080 
+	\uniFE2F.titlo448h1080 \uniFE26.titlo512h1080 
+	\uniFE2F.titlo512h1080 \uniFE26.titlo576h1080 
+	\uniFE2F.titlo576h1080 \uniFE26.titlo640h1080 
+	\uniFE2F.titlo640h1080 \uniFE26.titlo704h1080 
+	\uniFE2F.titlo704h1080 \uniFE26.titlo768h1080 
+	\uniFE2F.titlo768h1080 \uniFE26.titlo832h1080 
+	\uniFE2F.titlo832h1080 \uniFE26.titlo896h1080 
+	\uniFE2F.titlo896h1080 \uniFE26.titlo960h1080 
+	\uniFE2F.titlo960h1080 \uniFE26.titlo1024h1080 
+	\uniFE2F.titlo1024h1080 \uniFE26.titlo1088h1080 
+	\uniFE2F.titlo1088h1080 \uniFE26.titlo1152h1080 
+	\uniFE2F.titlo1152h1080 \uniFE26.titlo1216h1080 
+	\uniFE2F.titlo1216h1080 \uniFE26.titlo1344h1080 
+	\uniFE2F.titlo1344h1080 ]  by [\uniFE2E.titlo320h1080 \uniFE26.titlo320h1080 \uniFE2E.titlo320h1080 
+	\uniFE26.titlo320h1080 \uniFE2E.titlo384h1080 
+	\uniFE26.titlo384h1080 \uniFE2E.titlo384h1080 
+	\uniFE26.titlo384h1080 \uniFE2E.titlo448h1080 
+	\uniFE26.titlo448h1080 \uniFE2E.titlo448h1080 
+	\uniFE26.titlo448h1080 \uniFE2E.titlo512h1080 
+	\uniFE26.titlo512h1080 \uniFE2E.titlo512h1080 
+	\uniFE26.titlo512h1080 \uniFE2E.titlo576h1080 
+	\uniFE26.titlo576h1080 \uniFE2E.titlo576h1080 
+	\uniFE26.titlo576h1080 \uniFE2E.titlo640h1080 
+	\uniFE26.titlo640h1080 \uniFE2E.titlo640h1080 
+	\uniFE26.titlo640h1080 \uniFE2E.titlo704h1080 
+	\uniFE26.titlo704h1080 \uniFE2E.titlo704h1080 
+	\uniFE26.titlo704h1080 \uniFE2E.titlo768h1080 
+	\uniFE26.titlo768h1080 \uniFE2E.titlo768h1080 
+	\uniFE26.titlo768h1080 \uniFE2E.titlo832h1080 
+	\uniFE26.titlo832h1080 \uniFE2E.titlo832h1080 
+	\uniFE26.titlo832h1080 \uniFE2E.titlo896h1080 
+	\uniFE26.titlo896h1080 \uniFE2E.titlo896h1080 
+	\uniFE26.titlo896h1080 \uniFE2E.titlo960h1080 
+	\uniFE26.titlo960h1080 \uniFE2E.titlo960h1080 
+	\uniFE26.titlo960h1080 \uniFE2E.titlo1024h1080 
+	\uniFE26.titlo1024h1080 \uniFE2E.titlo1024h1080 
+	\uniFE26.titlo1024h1080 \uniFE2E.titlo1088h1080 
+	\uniFE26.titlo1088h1080 \uniFE2E.titlo1152h1080 
+	\uniFE26.titlo1152h1080 \uniFE2E.titlo1216h1080 
+	\uniFE26.titlo1216h1080 \uniFE2E.titlo1344h1080 
+	\uniFE26.titlo1344h1080 ];
+    reversesub [\uniFE2E.titlo320h637 \uniFE26.titlo320h637 \uniFE2E.titlo384h637 
+	\uniFE26.titlo384h637 \uniFE2E.titlo448h637 \uniFE26.titlo448h637 
+	\uniFE2E.titlo512h637 \uniFE26.titlo512h637 \uniFE2E.titlo576h637 
+	\uniFE26.titlo576h637 \uniFE2E.titlo640h637 \uniFE26.titlo640h637 
+	\uniFE2E.titlo704h637 \uniFE26.titlo704h637 \uniFE2E.titlo768h637 
+	\uniFE26.titlo768h637 \uniFE2E.titlo832h637 \uniFE26.titlo832h637 
+	\uniFE2E.titlo896h637 \uniFE26.titlo896h637 \uniFE2E.titlo960h637 
+	\uniFE26.titlo960h637 \uniFE2E.titlo1024h637 
+	\uniFE26.titlo1024h637 ]' [\afii10017 \afii10018 \afii10019 \afii10029 \afii10034 \afii10041 \afii10046 
+	\uniA640 \uniA642 \uniA644 \uniA649 \afii10020 \afii10075 \afii10110 
+	\uni046F \afii10021 \afii10022 \afii10025 \afii10026 \afii10028 
+	\afii10031 \afii10032 \afii10033 \afii10035 \afii10039 \afii10047 
+	\afii10049 \afii10053 \afii10054 \afii10086 \afii10145 \afii10147 
+	\afii10194 \uni0480 \uni0510 \uniA660 \afii10023 \afii10027 \afii10051 
+	\afii10060 \afii10061 \uni0400 \uni040D \uni046E \afii10024 \afii10030 
+	\afii10045 \uni0464 \uni046A \uni04A4 \uniA656 \uniA65E \afii10036 
+	\afii10037 \afii10040 \afii10041.old \afii10148 \afii10194.anchor 
+	\uni0471 \uni047F \uni04C2 \uniA64A \uniA64E \uniA662 \afii10038 
+	\afii10058 \uniA653 \afii10042 \afii10043 \afii10043.modern 
+	\afii10048 \afii10059 \uni0460 \uni0460.alt \uniA654 \uniA65A 
+	\afii10044 \afii10146.low \uni0466 \uniA658 \uniA664 \uniA668 
+	\afii10050 \afii10052 \afii10109 \uni045D \uni0477 \afii10055 
+	\afii10105 \uni1C84 \afii10056 \uniA69C \uniA69D \afii10057 \afii10099 
+	\afii10108 \uni04D1 \uni1C86 \uniA646 \uniA64B.low \afii10062 \uni0476 
+	\afii10065 \afii10066 \afii10067 \afii10077 \afii10080 \afii10082 
+	\afii10087 \afii10089 \afii10094 \afii10097 \afii10101 \uni0511 
+	\uni1C80 \uniA641 \uniA641.short \uniA643 \uniA645 \uniA669 \afii10068 
+	\afii10070 \afii10083 \afii10069 \afii10073 \afii10074 \afii10076 
+	\afii10079 \afii10081 \afii10084 \afii10085 \afii10088 \afii10089.old 
+	\afii10095 \afii10096 \afii10102 \afii10193 \afii10196 \uni0481 
+	\uni1C81 \uni1C83 \uniA655 \uniA661 \afii10071 \afii10098 \afii10072 
+	\afii10078 \afii10106 \afii10107 \afii10194.lowanchor \uni0461 
+	\uni046B \uniA65B \afii10090 \afii10091 \uni0479 \uni047B \uni1C85 
+	\uniA66B \uniA699 \uniA69B \afii10091.modern \uni0469 \uniA651 
+	\uniA651.connecting \uniA653.low \uniA65D \uniA667 \uniA66D 
+	\afii10092 \afii10093 \afii10093.connecting \afii10194.low \uni0465 
+	\uni0467 \uni04A5 \uniA657 \uniA659 \uniA65F \afii10100 \uni0450 
+	\afii10103 \uni1C82 \afii10103.dotaccent \afii10104 
+	\afii10105.dotless \uniA647 \afii10146 \uniA648 \afii10195 \uniA64F 
+	\uniA663 \uniA665 \uni0468 \uni047D \uniA650 \uniA65C \uniA666 \uniA698 
+	\uni046C \uni0478 \uniA64C \uni046D \uni0470 \uni0478.cap \uniA66C 
+	\uni047A \uniA66A \uniA66E \uniA69A \uni047C \uni047E 
+	\uni047E_gravecomb \uni047E_acutecomb \uni04C1 \uni04D0 \uni1C87 
+	\uniA64B \uni1C88 \uniA67F \uniA64D \uniA652 ] [\uniFE26.titlo320h875 \uniFE2F.titlo320h875 \uniFE26.titlo384h875 
+	\uniFE2F.titlo384h875 \uniFE26.titlo448h875 \uniFE2F.titlo448h875 
+	\uniFE26.titlo512h875 \uniFE2F.titlo512h875 \uniFE26.titlo576h875 
+	\uniFE2F.titlo576h875 \uniFE26.titlo640h875 \uniFE2F.titlo640h875 
+	\uniFE26.titlo704h875 \uniFE2F.titlo704h875 \uniFE26.titlo768h875 
+	\uniFE2F.titlo768h875 \uniFE26.titlo832h875 \uniFE2F.titlo832h875 
+	\uniFE26.titlo896h875 \uniFE2F.titlo896h875 \uniFE26.titlo960h875 
+	\uniFE2F.titlo960h875 \uniFE26.titlo1024h875 
+	\uniFE2F.titlo1024h875 \uniFE26.titlo1088h875 
+	\uniFE2F.titlo1088h875 \uniFE26.titlo1152h875 
+	\uniFE2F.titlo1152h875 \uniFE26.titlo1216h875 
+	\uniFE2F.titlo1216h875 \uniFE26.titlo1344h875 
+	\uniFE2F.titlo1344h875 ]  by [\uniFE2E.titlo320h875 \uniFE26.titlo320h875 \uniFE2E.titlo384h875 
+	\uniFE26.titlo384h875 \uniFE2E.titlo448h875 \uniFE26.titlo448h875 
+	\uniFE2E.titlo512h875 \uniFE26.titlo512h875 \uniFE2E.titlo576h875 
+	\uniFE26.titlo576h875 \uniFE2E.titlo640h875 \uniFE26.titlo640h875 
+	\uniFE2E.titlo704h875 \uniFE26.titlo704h875 \uniFE2E.titlo768h875 
+	\uniFE26.titlo768h875 \uniFE2E.titlo832h875 \uniFE26.titlo832h875 
+	\uniFE2E.titlo896h875 \uniFE26.titlo896h875 \uniFE2E.titlo960h875 
+	\uniFE26.titlo960h875 \uniFE2E.titlo1024h875 
+	\uniFE26.titlo1024h875 ];
+} TitloBackward;
+
+lookup TitloForward {
+  lookupflag 0;
+    sub [\uniFE2E.titlo320h1080 \uniFE26.titlo320h1080 \uniFE2E.titlo384h1080 
+	\uniFE26.titlo384h1080 \uniFE2E.titlo448h1080 
+	\uniFE26.titlo448h1080 \uniFE2E.titlo512h1080 
+	\uniFE26.titlo512h1080 \uniFE2E.titlo576h1080 
+	\uniFE26.titlo576h1080 \uniFE2E.titlo640h1080 
+	\uniFE26.titlo640h1080 \uniFE2E.titlo704h1080 
+	\uniFE26.titlo704h1080 \uniFE2E.titlo768h1080 
+	\uniFE26.titlo768h1080 \uniFE2E.titlo832h1080 
+	\uniFE26.titlo832h1080 \uniFE2E.titlo896h1080 
+	\uniFE26.titlo896h1080 \uniFE2E.titlo960h1080 
+	\uniFE26.titlo960h1080 \uniFE2E.titlo1024h1080 
+	\uniFE26.titlo1024h1080 \uniFE2E.titlo1088h1080 
+	\uniFE26.titlo1088h1080 \uniFE2E.titlo1152h1080 
+	\uniFE26.titlo1152h1080 \uniFE2E.titlo1216h1080 
+	\uniFE26.titlo1216h1080 \uniFE2E.titlo1344h1080 
+	\uniFE26.titlo1344h1080 ] [\afii10017 \afii10018 \afii10019 \afii10029 \afii10034 \afii10041 \afii10046 
+	\uniA640 \uniA642 \uniA644 \uniA649 \afii10020 \afii10075 \afii10110 
+	\uni046F \afii10021 \afii10022 \afii10025 \afii10026 \afii10028 
+	\afii10031 \afii10032 \afii10033 \afii10035 \afii10039 \afii10047 
+	\afii10049 \afii10053 \afii10054 \afii10086 \afii10145 \afii10147 
+	\afii10194 \uni0480 \uni0510 \uniA660 \afii10023 \afii10027 \afii10051 
+	\afii10060 \afii10061 \uni0400 \uni040D \uni046E \afii10024 \afii10030 
+	\afii10045 \uni0464 \uni046A \uni04A4 \uniA656 \uniA65E \afii10036 
+	\afii10037 \afii10040 \afii10041.old \afii10148 \afii10194.anchor 
+	\uni0471 \uni047F \uni04C2 \uniA64A \uniA64E \uniA662 \afii10038 
+	\afii10058 \uniA653 \afii10042 \afii10043 \afii10043.modern 
+	\afii10048 \afii10059 \uni0460 \uni0460.alt \uniA654 \uniA65A 
+	\afii10044 \afii10146.low \uni0466 \uniA658 \uniA664 \uniA668 
+	\afii10050 \afii10052 \afii10109 \uni045D \uni0477 \afii10055 
+	\afii10105 \uni1C84 \afii10056 \uniA69C \uniA69D \afii10057 \afii10099 
+	\afii10108 \uni04D1 \uni1C86 \uniA646 \uniA64B.low \afii10062 \uni0476 
+	\afii10065 \afii10066 \afii10067 \afii10077 \afii10080 \afii10082 
+	\afii10087 \afii10089 \afii10094 \afii10097 \afii10101 \uni0511 
+	\uni1C80 \uniA641 \uniA641.short \uniA643 \uniA645 \uniA669 \afii10068 
+	\afii10070 \afii10083 \afii10069 \afii10073 \afii10074 \afii10076 
+	\afii10079 \afii10081 \afii10084 \afii10085 \afii10088 \afii10089.old 
+	\afii10095 \afii10096 \afii10102 \afii10193 \afii10196 \uni0481 
+	\uni1C81 \uni1C83 \uniA655 \uniA661 \afii10071 \afii10098 \afii10072 
+	\afii10078 \afii10106 \afii10107 \afii10194.lowanchor \uni0461 
+	\uni046B \uniA65B \afii10090 \afii10091 \uni0479 \uni047B \uni1C85 
+	\uniA66B \uniA699 \uniA69B \afii10091.modern \uni0469 \uniA651 
+	\uniA651.connecting \uniA653.low \uniA65D \uniA667 \uniA66D 
+	\afii10092 \afii10093 \afii10093.connecting \afii10194.low \uni0465 
+	\uni0467 \uni04A5 \uniA657 \uniA659 \uniA65F \afii10100 \uni0450 
+	\afii10103 \uni1C82 \afii10103.dotaccent \afii10104 
+	\afii10105.dotless \uniA647 \afii10146 \uniA648 \afii10195 \uniA64F 
+	\uniA663 \uniA665 \uni0468 \uni047D \uniA650 \uniA65C \uniA666 \uniA698 
+	\uni046C \uni0478 \uniA64C \uni046D \uni0470 \uni0478.cap \uniA66C 
+	\uni047A \uniA66A \uniA66E \uniA69A \uni047C \uni047E 
+	\uni047E_gravecomb \uni047E_acutecomb \uni04C1 \uni04D0 \uni1C87 
+	\uniA64B \uni1C88 \uniA67F \uniA64D \uniA652 ] [\uniFE26.titlo320h637 \uniFE2F.titlo320h637 \uniFE26.titlo320h875 
+	\uniFE2F.titlo320h875 \uniFE26.titlo384h637 \uniFE2F.titlo384h637 
+	\uniFE26.titlo384h875 \uniFE2F.titlo384h875 \uniFE26.titlo448h637 
+	\uniFE2F.titlo448h637 \uniFE26.titlo448h875 \uniFE2F.titlo448h875 
+	\uniFE26.titlo512h637 \uniFE2F.titlo512h637 \uniFE26.titlo512h875 
+	\uniFE2F.titlo512h875 \uniFE26.titlo576h637 \uniFE2F.titlo576h637 
+	\uniFE26.titlo576h875 \uniFE2F.titlo576h875 \uniFE26.titlo640h637 
+	\uniFE2F.titlo640h637 \uniFE26.titlo640h875 \uniFE2F.titlo640h875 
+	\uniFE26.titlo704h637 \uniFE2F.titlo704h637 \uniFE26.titlo704h875 
+	\uniFE2F.titlo704h875 \uniFE26.titlo768h637 \uniFE2F.titlo768h637 
+	\uniFE26.titlo768h875 \uniFE2F.titlo768h875 \uniFE26.titlo832h637 
+	\uniFE2F.titlo832h637 \uniFE26.titlo832h875 \uniFE2F.titlo832h875 
+	\uniFE26.titlo896h637 \uniFE2F.titlo896h637 \uniFE26.titlo896h875 
+	\uniFE2F.titlo896h875 \uniFE26.titlo960h637 \uniFE2F.titlo960h637 
+	\uniFE26.titlo960h875 \uniFE2F.titlo960h875 \uniFE26.titlo1024h637 
+	\uniFE2F.titlo1024h637 \uniFE26.titlo1024h875 
+	\uniFE2F.titlo1024h875 \uniFE26.titlo1088h875 
+	\uniFE2F.titlo1088h875 \uniFE26.titlo1152h875 
+	\uniFE2F.titlo1152h875 \uniFE26.titlo1216h875 
+	\uniFE2F.titlo1216h875 \uniFE26.titlo1344h875 
+	\uniFE2F.titlo1344h875 ]'  by [\uniFE26.titlo320h1080 
+	\uniFE2F.titlo320h1080 \uniFE26.titlo320h1080 \uniFE2F.titlo320h1080 
+	\uniFE26.titlo384h1080 \uniFE2F.titlo384h1080 \uniFE26.titlo384h1080 
+	\uniFE2F.titlo384h1080 \uniFE26.titlo448h1080 \uniFE2F.titlo448h1080 
+	\uniFE26.titlo448h1080 \uniFE2F.titlo448h1080 \uniFE26.titlo512h1080 
+	\uniFE2F.titlo512h1080 \uniFE26.titlo512h1080 \uniFE2F.titlo512h1080 
+	\uniFE26.titlo576h1080 \uniFE2F.titlo576h1080 \uniFE26.titlo576h1080 
+	\uniFE2F.titlo576h1080 \uniFE26.titlo640h1080 \uniFE2F.titlo640h1080 
+	\uniFE26.titlo640h1080 \uniFE2F.titlo640h1080 \uniFE26.titlo704h1080 
+	\uniFE2F.titlo704h1080 \uniFE26.titlo704h1080 \uniFE2F.titlo704h1080 
+	\uniFE26.titlo768h1080 \uniFE2F.titlo768h1080 \uniFE26.titlo768h1080 
+	\uniFE2F.titlo768h1080 \uniFE26.titlo832h1080 \uniFE2F.titlo832h1080 
+	\uniFE26.titlo832h1080 \uniFE2F.titlo832h1080 \uniFE26.titlo896h1080 
+	\uniFE2F.titlo896h1080 \uniFE26.titlo896h1080 \uniFE2F.titlo896h1080 
+	\uniFE26.titlo960h1080 \uniFE2F.titlo960h1080 \uniFE26.titlo960h1080 
+	\uniFE2F.titlo960h1080 \uniFE26.titlo1024h1080 \uniFE2F.titlo1024h1080 
+	\uniFE26.titlo1024h1080 \uniFE2F.titlo1024h1080 \uniFE26.titlo1088h1080 
+	\uniFE2F.titlo1088h1080 \uniFE26.titlo1152h1080 \uniFE2F.titlo1152h1080 
+	\uniFE26.titlo1216h1080 \uniFE2F.titlo1216h1080 \uniFE26.titlo1344h1080 
+	\uniFE2F.titlo1344h1080 ];
+    sub [\uniFE2E.titlo320h875 \uniFE26.titlo320h875 \uniFE2E.titlo384h875 
+	\uniFE26.titlo384h875 \uniFE2E.titlo448h875 \uniFE26.titlo448h875 
+	\uniFE2E.titlo512h875 \uniFE26.titlo512h875 \uniFE2E.titlo576h875 
+	\uniFE26.titlo576h875 \uniFE2E.titlo640h875 \uniFE26.titlo640h875 
+	\uniFE2E.titlo704h875 \uniFE26.titlo704h875 \uniFE2E.titlo768h875 
+	\uniFE26.titlo768h875 \uniFE2E.titlo832h875 \uniFE26.titlo832h875 
+	\uniFE2E.titlo896h875 \uniFE26.titlo896h875 \uniFE2E.titlo960h875 
+	\uniFE26.titlo960h875 \uniFE2E.titlo1024h875 
+	\uniFE26.titlo1024h875 \uniFE2E.titlo1088h875 
+	\uniFE26.titlo1088h875 \uniFE2E.titlo1152h875 
+	\uniFE26.titlo1152h875 \uniFE2E.titlo1216h875 
+	\uniFE26.titlo1216h875 \uniFE2E.titlo1344h875 
+	\uniFE26.titlo1344h875 ] [\afii10017 \afii10018 \afii10019 \afii10029 \afii10034 \afii10041 \afii10046 
+	\uniA640 \uniA642 \uniA644 \uniA649 \afii10020 \afii10075 \afii10110 
+	\uni046F \afii10021 \afii10022 \afii10025 \afii10026 \afii10028 
+	\afii10031 \afii10032 \afii10033 \afii10035 \afii10039 \afii10047 
+	\afii10049 \afii10053 \afii10054 \afii10086 \afii10145 \afii10147 
+	\afii10194 \uni0480 \uni0510 \uniA660 \afii10023 \afii10027 \afii10051 
+	\afii10060 \afii10061 \uni0400 \uni040D \uni046E \afii10024 \afii10030 
+	\afii10045 \uni0464 \uni046A \uni04A4 \uniA656 \uniA65E \afii10036 
+	\afii10037 \afii10040 \afii10041.old \afii10148 \afii10194.anchor 
+	\uni0471 \uni047F \uni04C2 \uniA64A \uniA64E \uniA662 \afii10038 
+	\afii10058 \uniA653 \afii10042 \afii10043 \afii10043.modern 
+	\afii10048 \afii10059 \uni0460 \uni0460.alt \uniA654 \uniA65A 
+	\afii10044 \afii10146.low \uni0466 \uniA658 \uniA664 \uniA668 
+	\afii10050 \afii10052 \afii10109 \uni045D \uni0477 \afii10055 
+	\afii10105 \uni1C84 \afii10056 \uniA69C \uniA69D \afii10057 \afii10099 
+	\afii10108 \uni04D1 \uni1C86 \uniA646 \uniA64B.low \afii10062 \uni0476 
+	\afii10065 \afii10066 \afii10067 \afii10077 \afii10080 \afii10082 
+	\afii10087 \afii10089 \afii10094 \afii10097 \afii10101 \uni0511 
+	\uni1C80 \uniA641 \uniA641.short \uniA643 \uniA645 \uniA669 \afii10068 
+	\afii10070 \afii10083 \afii10069 \afii10073 \afii10074 \afii10076 
+	\afii10079 \afii10081 \afii10084 \afii10085 \afii10088 \afii10089.old 
+	\afii10095 \afii10096 \afii10102 \afii10193 \afii10196 \uni0481 
+	\uni1C81 \uni1C83 \uniA655 \uniA661 \afii10071 \afii10098 \afii10072 
+	\afii10078 \afii10106 \afii10107 \afii10194.lowanchor \uni0461 
+	\uni046B \uniA65B \afii10090 \afii10091 \uni0479 \uni047B \uni1C85 
+	\uniA66B \uniA699 \uniA69B \afii10091.modern \uni0469 \uniA651 
+	\uniA651.connecting \uniA653.low \uniA65D \uniA667 \uniA66D 
+	\afii10092 \afii10093 \afii10093.connecting \afii10194.low \uni0465 
+	\uni0467 \uni04A5 \uniA657 \uniA659 \uniA65F \afii10100 \uni0450 
+	\afii10103 \uni1C82 \afii10103.dotaccent \afii10104 
+	\afii10105.dotless \uniA647 \afii10146 \uniA648 \afii10195 \uniA64F 
+	\uniA663 \uniA665 \uni0468 \uni047D \uniA650 \uniA65C \uniA666 \uniA698 
+	\uni046C \uni0478 \uniA64C \uni046D \uni0470 \uni0478.cap \uniA66C 
+	\uni047A \uniA66A \uniA66E \uniA69A \uni047C \uni047E 
+	\uni047E_gravecomb \uni047E_acutecomb \uni04C1 \uni04D0 \uni1C87 
+	\uniA64B \uni1C88 \uniA67F \uniA64D \uniA652 ] [\uniFE26.titlo320h637 \uniFE2F.titlo320h637 \uniFE26.titlo384h637 
+	\uniFE2F.titlo384h637 \uniFE26.titlo448h637 \uniFE2F.titlo448h637 
+	\uniFE26.titlo512h637 \uniFE2F.titlo512h637 \uniFE26.titlo576h637 
+	\uniFE2F.titlo576h637 \uniFE26.titlo640h637 \uniFE2F.titlo640h637 
+	\uniFE26.titlo704h637 \uniFE2F.titlo704h637 \uniFE26.titlo768h637 
+	\uniFE2F.titlo768h637 \uniFE26.titlo832h637 \uniFE2F.titlo832h637 
+	\uniFE26.titlo896h637 \uniFE2F.titlo896h637 \uniFE26.titlo960h637 
+	\uniFE2F.titlo960h637 \uniFE26.titlo1024h637 
+	\uniFE2F.titlo1024h637 ]'  by [\uniFE26.titlo320h875 
+	\uniFE2F.titlo320h875 \uniFE26.titlo384h875 \uniFE2F.titlo384h875 
+	\uniFE26.titlo448h875 \uniFE2F.titlo448h875 \uniFE26.titlo512h875 
+	\uniFE2F.titlo512h875 \uniFE26.titlo576h875 \uniFE2F.titlo576h875 
+	\uniFE26.titlo640h875 \uniFE2F.titlo640h875 \uniFE26.titlo704h875 
+	\uniFE2F.titlo704h875 \uniFE26.titlo768h875 \uniFE2F.titlo768h875 
+	\uniFE26.titlo832h875 \uniFE2F.titlo832h875 \uniFE26.titlo896h875 
+	\uniFE2F.titlo896h875 \uniFE26.titlo960h875 \uniFE2F.titlo960h875 
+	\uniFE26.titlo1024h875 \uniFE2F.titlo1024h875 ];
+} TitloForward;
+
 feature ss06 {
   featureNames {
     name 3 1 0x419 "\041e\0442\043e\0431\0440\0430\0436\0430\0442\044c \0434\0435\0441\044f\0442\0438\0447\043d\043e\0435 i \0441 \043e\0434\043d\043e\0439 \0442\043e\0447\043a\043e\0439";
@@ -925,6 +1910,12 @@ feature ccmp {
       lookup ccmpContextSpecificAccentsChained;
       lookup ccmpCyrillicAccentsChained;
       lookup ccmpCapitalAccentsChained;
+      lookup TitloFindEnd;
+      lookup TitloFindStart;
+      lookup TitloRestore;
+      lookup TitloFit;
+      lookup TitloBackward;
+      lookup TitloForward;
 
  script cyrl;
      language dflt ;
@@ -934,6 +1925,12 @@ feature ccmp {
       lookup ccmpContextSpecificAccentsChained;
       lookup ccmpCyrillicAccentsChained;
       lookup ccmpCapitalAccentsChained;
+      lookup TitloFindEnd;
+      lookup TitloFindStart;
+      lookup TitloRestore;
+      lookup TitloFit;
+      lookup TitloBackward;
+      lookup TitloForward;
 
  script latn;
      language dflt ;
@@ -2332,625 +3329,625 @@ lookup kernHorizontalKerning {
     pos \afii10089.old \afii10077 -36;
     pos \afii10089.old \afii10069 -53;
   subtable;
-    @kc48_first_1 = [\afii10018 ];
-    @kc48_first_2 = [\afii10019 ];
-    @kc48_first_3 = [\afii10052 \afii10020 \uni04A4 ];
-    @kc48_first_4 = [\afii10050 ];
-    @kc48_first_5 = [\afii10021 ];
-    @kc48_first_6 = [\afii10053 \afii10022 \afii10035 \uni0464 ];
-    @kc48_first_7 = [\afii10054 ];
-    @kc48_first_8 = [\afii10024 ];
-    @kc48_first_9 = [\afii10025 ];
-    @kc48_first_10 = [\afii10061 \afii10028 ];
-    @kc48_first_11 = [\afii10029 \afii10030 ];
-    @kc48_first_12 = [\afii10032 \afii10048 \afii10147 \uniA668 \uniA66C \uniA698 ];
-    @kc48_first_13 = [\afii10034 ];
-    @kc48_first_14 = [\afii10036 ];
-    @kc48_first_15 = [\afii10062 \afii10037 \afii10148 \uni0476 \uni0478.cap ];
-    @kc48_first_16 = [\afii10038 ];
-    @kc48_first_17 = [\afii10039 ];
-    @kc48_first_18 = [\afii10040 \afii10043.modern ];
-    @kc48_first_19 = [\afii10058 \afii10059 \afii10044 \afii10046 \uniA64E ];
-    @kc48_first_20 = [\afii10146 \uniA652 \afii10146.low ];
-    @kc48_first_21 = [\afii10047 ];
-    @kc48_first_22 = [\uni0460 ];
-    @kc48_first_23 = [\uni0466 \uni0468 \uniA658 \uniA65C ];
-    @kc48_first_24 = [\uni046A \uni046C ];
-    @kc48_first_25 = [\uni0470 ];
-    @kc48_first_26 = [\uni047A \uniA66A \uniA69A ];
-    @kc48_first_27 = [\uni047E \uniA64C \uni047E_gravecomb \uni047E_acutecomb ];
-    @kc48_first_28 = [\uniA65E ];
-    @kc48_first_29 = [\uniA646 ];
-    @kc48_first_30 = [\afii10041.old ];
-    @kc48_second_1 = [\afii10017 \uni04D0 ];
-    @kc48_second_2 = [\afii10021 \uniA662 ];
-    @kc48_second_3 = [\uni0400 \afii10023 \afii10053 \afii10022 \afii10035 ];
-    @kc48_second_4 = [\afii10024 \uni04C1 ];
-    @kc48_second_5 = [\afii10054 ];
-    @kc48_second_6 = [\uniA644 ];
-    @kc48_second_7 = [\afii10025 ];
-    @kc48_second_8 = [\uniA640 \uniA642 ];
-    @kc48_second_9 = [\afii10058 \afii10029 \afii10030 \uniA664 \uniA666 ];
-    @kc48_second_10 = [\afii10032 \afii10147 ];
-    @kc48_second_11 = [\afii10034 ];
-    @kc48_second_12 = [\afii10036 ];
-    @kc48_second_13 = [\afii10062 \afii10037 \uni0478.cap ];
-    @kc48_second_14 = [\afii10038 ];
-    @kc48_second_15 = [\afii10039 ];
-    @kc48_second_16 = [\afii10041 ];
-    @kc48_second_17 = [\afii10044 \afii10146 \uniA650 \afii10146.low ];
-    @kc48_second_18 = [\afii10047 ];
-    @kc48_second_19 = [\afii10049 ];
-    @kc48_second_20 = [\afii10057 ];
-    @kc48_second_21 = [\uni0466 \uniA658 ];
-    @kc48_second_22 = [\uni046A ];
-    @kc48_second_23 = [\uni047A ];
-    @kc48_second_24 = [\uni0460 ];
-    @kc48_second_25 = [\uni047E \uniA64C ];
-    @kc48_second_26 = [\uni0470 ];
-    @kc48_second_27 = [\afii10148 \uni0476 ];
-    @kc48_second_28 = [\afii10065 \uni04D1 ];
-    @kc48_second_29 = [\afii10066 \afii10067 \afii10068 \afii10074 \afii10076 \afii10079 \afii10081 
+    @kc174_first_1 = [\afii10018 ];
+    @kc174_first_2 = [\afii10019 ];
+    @kc174_first_3 = [\afii10052 \afii10020 \uni04A4 ];
+    @kc174_first_4 = [\afii10050 ];
+    @kc174_first_5 = [\afii10021 ];
+    @kc174_first_6 = [\afii10053 \afii10022 \afii10035 \uni0464 ];
+    @kc174_first_7 = [\afii10054 ];
+    @kc174_first_8 = [\afii10024 ];
+    @kc174_first_9 = [\afii10025 ];
+    @kc174_first_10 = [\afii10061 \afii10028 ];
+    @kc174_first_11 = [\afii10029 \afii10030 ];
+    @kc174_first_12 = [\afii10032 \afii10048 \afii10147 \uniA668 \uniA66C \uniA698 ];
+    @kc174_first_13 = [\afii10034 ];
+    @kc174_first_14 = [\afii10036 ];
+    @kc174_first_15 = [\afii10062 \afii10037 \afii10148 \uni0476 \uni0478.cap ];
+    @kc174_first_16 = [\afii10038 ];
+    @kc174_first_17 = [\afii10039 ];
+    @kc174_first_18 = [\afii10040 \afii10043.modern ];
+    @kc174_first_19 = [\afii10058 \afii10059 \afii10044 \afii10046 \uniA64E ];
+    @kc174_first_20 = [\afii10146 \uniA652 \afii10146.low ];
+    @kc174_first_21 = [\afii10047 ];
+    @kc174_first_22 = [\uni0460 ];
+    @kc174_first_23 = [\uni0466 \uni0468 \uniA658 \uniA65C ];
+    @kc174_first_24 = [\uni046A \uni046C ];
+    @kc174_first_25 = [\uni0470 ];
+    @kc174_first_26 = [\uni047A \uniA66A \uniA69A ];
+    @kc174_first_27 = [\uni047E \uniA64C \uni047E_gravecomb \uni047E_acutecomb ];
+    @kc174_first_28 = [\uniA65E ];
+    @kc174_first_29 = [\uniA646 ];
+    @kc174_first_30 = [\afii10041.old ];
+    @kc174_second_1 = [\afii10017 \uni04D0 ];
+    @kc174_second_2 = [\afii10021 \uniA662 ];
+    @kc174_second_3 = [\uni0400 \afii10023 \afii10053 \afii10022 \afii10035 ];
+    @kc174_second_4 = [\afii10024 \uni04C1 ];
+    @kc174_second_5 = [\afii10054 ];
+    @kc174_second_6 = [\uniA644 ];
+    @kc174_second_7 = [\afii10025 ];
+    @kc174_second_8 = [\uniA640 \uniA642 ];
+    @kc174_second_9 = [\afii10058 \afii10029 \afii10030 \uniA664 \uniA666 ];
+    @kc174_second_10 = [\afii10032 \afii10147 ];
+    @kc174_second_11 = [\afii10034 ];
+    @kc174_second_12 = [\afii10036 ];
+    @kc174_second_13 = [\afii10062 \afii10037 \uni0478.cap ];
+    @kc174_second_14 = [\afii10038 ];
+    @kc174_second_15 = [\afii10039 ];
+    @kc174_second_16 = [\afii10041 ];
+    @kc174_second_17 = [\afii10044 \afii10146 \uniA650 \afii10146.low ];
+    @kc174_second_18 = [\afii10047 ];
+    @kc174_second_19 = [\afii10049 ];
+    @kc174_second_20 = [\afii10057 ];
+    @kc174_second_21 = [\uni0466 \uniA658 ];
+    @kc174_second_22 = [\uni046A ];
+    @kc174_second_23 = [\uni047A ];
+    @kc174_second_24 = [\uni0460 ];
+    @kc174_second_25 = [\uni047E \uniA64C ];
+    @kc174_second_26 = [\uni0470 ];
+    @kc174_second_27 = [\afii10148 \uni0476 ];
+    @kc174_second_28 = [\afii10065 \uni04D1 ];
+    @kc174_second_29 = [\afii10066 \afii10067 \afii10068 \afii10074 \afii10076 \afii10079 \afii10081 
 	\afii10088 \afii10090 \afii10091 \afii10093 \afii10096 \afii10100 
 	\afii10103 \afii10107 \afii10109 \uni045D \afii10193 \uni0465 \uni0469 
 	\uni046D \afii10098 \uni04A5 \uniA647 \uniA657 \uniA65D \uniA661 
 	\uniA653.low \afii10091.modern \afii10093.connecting 
 	\uniA651.connecting ];
-    @kc48_second_30 = [\afii10069 \uniA663 ];
-    @kc48_second_31 = [\afii10070 \uni0450 \afii10071 ];
-    @kc48_second_32 = [\afii10072 \uni04C2 ];
-    @kc48_second_33 = [\afii10073 ];
-    @kc48_second_34 = [\afii10077 \afii10078 \afii10106 \uniA665 \uniA667 ];
-    @kc48_second_35 = [\afii10080 \uni0461 \uni0479 \uni047B \uniA64D \uniA655 \uniA66B \uniA66D 
+    @kc174_second_30 = [\afii10069 \uniA663 ];
+    @kc174_second_31 = [\afii10070 \uni0450 \afii10071 ];
+    @kc174_second_32 = [\afii10072 \uni04C2 ];
+    @kc174_second_33 = [\afii10073 ];
+    @kc174_second_34 = [\afii10077 \afii10078 \afii10106 \uniA665 \uniA667 ];
+    @kc174_second_35 = [\afii10080 \uni0461 \uni0479 \uni047B \uniA64D \uniA655 \uniA66B \uniA66D 
 	\uniA699 \uniA69B \uni1C82 ];
-    @kc48_second_36 = [\afii10082 ];
-    @kc48_second_37 = [\afii10084 ];
-    @kc48_second_38 = [\afii10085 \uni0471 \afii10196 \uni0477 ];
-    @kc48_second_39 = [\afii10086 ];
-    @kc48_second_40 = [\afii10089 ];
-    @kc48_second_41 = [\afii10092 \uniA651 ];
-    @kc48_second_42 = [\afii10097 ];
-    @kc48_second_43 = [\uni046B ];
-    @kc48_second_44 = [\uni0467 \uniA659 \uniA65F ];
-    @kc48_second_45 = [\afii10195 ];
-    @kc48_second_46 = [\afii10041.old ];
-    @kc48_second_47 = [\comma \period ];
-    pos @kc48_first_1 @kc48_second_13 -18;
-    pos @kc48_first_2 @kc48_second_12 -7;
-    pos @kc48_first_2 @kc48_second_13 -30;
-    pos @kc48_first_3 @kc48_second_1 -41;
-    pos @kc48_first_3 @kc48_second_2 -108;
-    pos @kc48_first_3 @kc48_second_3 -36;
-    pos @kc48_first_3 @kc48_second_6 -36;
-    pos @kc48_first_3 @kc48_second_7 -70;
-    pos @kc48_first_3 @kc48_second_9 -79;
-    pos @kc48_first_3 @kc48_second_10 -30;
-    pos @kc48_first_3 @kc48_second_11 -29;
-    pos @kc48_first_3 @kc48_second_13 16;
-    pos @kc48_first_3 @kc48_second_14 -45;
-    pos @kc48_first_3 @kc48_second_17 21;
-    pos @kc48_first_3 @kc48_second_18 -70;
-    pos @kc48_first_3 @kc48_second_19 -18;
-    pos @kc48_first_3 @kc48_second_21 -104;
-    pos @kc48_first_3 @kc48_second_22 -36;
-    pos @kc48_first_3 @kc48_second_23 -28;
-    pos @kc48_first_3 @kc48_second_28 -145;
-    pos @kc48_first_3 @kc48_second_29 -66;
-    pos @kc48_first_3 @kc48_second_30 -129;
-    pos @kc48_first_3 @kc48_second_31 -104;
-    pos @kc48_first_3 @kc48_second_33 -67;
-    pos @kc48_first_3 @kc48_second_34 -101;
-    pos @kc48_first_3 @kc48_second_35 -119;
-    pos @kc48_first_3 @kc48_second_36 -108;
-    pos @kc48_first_3 @kc48_second_38 -27;
-    pos @kc48_first_3 @kc48_second_41 -36;
-    pos @kc48_first_3 @kc48_second_43 -79;
-    pos @kc48_first_3 @kc48_second_44 -138;
-    pos @kc48_first_3 @kc48_second_47 -87;
-    pos @kc48_first_4 @kc48_second_1 -104;
-    pos @kc48_first_4 @kc48_second_2 -94;
-    pos @kc48_first_4 @kc48_second_9 -130;
-    pos @kc48_first_4 @kc48_second_10 -51;
-    pos @kc48_first_4 @kc48_second_21 -133;
-    pos @kc48_first_4 @kc48_second_28 -179;
-    pos @kc48_first_4 @kc48_second_29 -131;
-    pos @kc48_first_4 @kc48_second_31 -159;
-    pos @kc48_first_4 @kc48_second_32 -115;
-    pos @kc48_first_4 @kc48_second_33 -141;
-    pos @kc48_first_4 @kc48_second_38 -139;
-    pos @kc48_first_4 @kc48_second_42 -150;
-    pos @kc48_first_5 @kc48_second_3 -66;
-    pos @kc48_first_5 @kc48_second_10 -62;
-    pos @kc48_first_5 @kc48_second_12 -52;
-    pos @kc48_first_5 @kc48_second_13 -79;
-    pos @kc48_first_5 @kc48_second_16 -52;
-    pos @kc48_first_5 @kc48_second_17 -64;
-    pos @kc48_first_5 @kc48_second_23 -43;
-    pos @kc48_first_5 @kc48_second_24 -62;
-    pos @kc48_first_5 @kc48_second_25 -53;
-    pos @kc48_first_5 @kc48_second_31 -28;
-    pos @kc48_first_5 @kc48_second_35 -21;
-    pos @kc48_first_5 @kc48_second_38 -21;
-    pos @kc48_first_5 @kc48_second_41 -80;
-    pos @kc48_first_6 @kc48_second_2 -43;
-    pos @kc48_first_6 @kc48_second_4 -12;
-    pos @kc48_first_6 @kc48_second_9 -7;
-    pos @kc48_first_6 @kc48_second_12 -16;
-    pos @kc48_first_6 @kc48_second_13 -27;
-    pos @kc48_first_6 @kc48_second_18 -20;
-    pos @kc48_first_6 @kc48_second_27 -21;
-    pos @kc48_first_6 @kc48_second_30 -25;
-    pos @kc48_first_7 @kc48_second_17 -43;
-    pos @kc48_first_8 @kc48_second_3 -27;
-    pos @kc48_first_8 @kc48_second_10 -35;
-    pos @kc48_first_8 @kc48_second_23 -27;
-    pos @kc48_first_8 @kc48_second_25 -36;
-    pos @kc48_first_8 @kc48_second_38 -14;
-    pos @kc48_first_9 @kc48_second_2 -21;
-    pos @kc48_first_9 @kc48_second_13 -62;
-    pos @kc48_first_10 @kc48_second_3 -27;
-    pos @kc48_first_10 @kc48_second_10 -21;
-    pos @kc48_first_10 @kc48_second_13 -14;
-    pos @kc48_first_10 @kc48_second_14 -31;
-    pos @kc48_first_10 @kc48_second_23 -36;
-    pos @kc48_first_10 @kc48_second_24 -21;
-    pos @kc48_first_10 @kc48_second_25 -21;
-    pos @kc48_first_10 @kc48_second_27 -12;
-    pos @kc48_first_11 @kc48_second_3 -30;
-    pos @kc48_first_11 @kc48_second_10 -28;
-    pos @kc48_first_11 @kc48_second_12 -7;
-    pos @kc48_first_11 @kc48_second_13 -36;
-    pos @kc48_first_11 @kc48_second_16 -21;
-    pos @kc48_first_11 @kc48_second_17 -27;
-    pos @kc48_first_11 @kc48_second_23 -21;
-    pos @kc48_first_11 @kc48_second_24 -18;
-    pos @kc48_first_11 @kc48_second_25 -14;
-    pos @kc48_first_11 @kc48_second_31 -14;
-    pos @kc48_first_11 @kc48_second_38 -21;
-    pos @kc48_first_11 @kc48_second_41 -65;
-    pos @kc48_first_11 @kc48_second_46 -27;
-    pos @kc48_first_12 @kc48_second_2 -79;
-    pos @kc48_first_12 @kc48_second_4 -35;
-    pos @kc48_first_12 @kc48_second_8 -21;
-    pos @kc48_first_12 @kc48_second_9 -16;
-    pos @kc48_first_12 @kc48_second_12 -36;
-    pos @kc48_first_12 @kc48_second_13 -103;
-    pos @kc48_first_12 @kc48_second_15 -50;
-    pos @kc48_first_12 @kc48_second_27 -58;
-    pos @kc48_first_12 @kc48_second_30 -45;
-    pos @kc48_first_12 @kc48_second_34 -27;
-    pos @kc48_first_12 @kc48_second_46 -21;
-    pos @kc48_first_13 @kc48_second_2 -94;
-    pos @kc48_first_13 @kc48_second_5 -50;
-    pos @kc48_first_13 @kc48_second_7 -57;
-    pos @kc48_first_13 @kc48_second_9 -51;
-    pos @kc48_first_13 @kc48_second_13 -31;
-    pos @kc48_first_13 @kc48_second_18 -51;
-    pos @kc48_first_13 @kc48_second_20 -108;
-    pos @kc48_first_13 @kc48_second_21 -72;
-    pos @kc48_first_13 @kc48_second_28 -101;
-    pos @kc48_first_13 @kc48_second_30 -79;
-    pos @kc48_first_13 @kc48_second_31 -21;
-    pos @kc48_first_13 @kc48_second_47 -129;
-    pos @kc48_first_14 @kc48_second_1 -50;
-    pos @kc48_first_14 @kc48_second_2 -80;
-    pos @kc48_first_14 @kc48_second_3 -45;
-    pos @kc48_first_14 @kc48_second_5 -64;
-    pos @kc48_first_14 @kc48_second_6 -43;
-    pos @kc48_first_14 @kc48_second_7 -79;
-    pos @kc48_first_14 @kc48_second_9 -79;
-    pos @kc48_first_14 @kc48_second_10 -36;
-    pos @kc48_first_14 @kc48_second_11 -36;
-    pos @kc48_first_14 @kc48_second_18 -79;
-    pos @kc48_first_14 @kc48_second_19 -30;
-    pos @kc48_first_14 @kc48_second_21 -108;
-    pos @kc48_first_14 @kc48_second_22 -43;
-    pos @kc48_first_14 @kc48_second_23 -37;
-    pos @kc48_first_14 @kc48_second_25 -27;
-    pos @kc48_first_14 @kc48_second_28 -131;
-    pos @kc48_first_14 @kc48_second_29 -79;
-    pos @kc48_first_14 @kc48_second_30 -101;
-    pos @kc48_first_14 @kc48_second_31 -96;
-    pos @kc48_first_14 @kc48_second_33 -101;
-    pos @kc48_first_14 @kc48_second_34 -101;
-    pos @kc48_first_14 @kc48_second_35 -101;
-    pos @kc48_first_14 @kc48_second_36 -94;
-    pos @kc48_first_14 @kc48_second_38 -21;
-    pos @kc48_first_14 @kc48_second_39 -115;
-    pos @kc48_first_14 @kc48_second_41 -43;
-    pos @kc48_first_14 @kc48_second_44 -108;
-    pos @kc48_first_14 @kc48_second_47 -81;
-    pos @kc48_first_15 @kc48_second_1 -81;
-    pos @kc48_first_15 @kc48_second_2 -122;
-    pos @kc48_first_15 @kc48_second_3 -55;
-    pos @kc48_first_15 @kc48_second_5 -72;
-    pos @kc48_first_15 @kc48_second_7 -86;
-    pos @kc48_first_15 @kc48_second_9 -123;
-    pos @kc48_first_15 @kc48_second_10 -81;
-    pos @kc48_first_15 @kc48_second_11 -62;
-    pos @kc48_first_15 @kc48_second_12 27;
-    pos @kc48_first_15 @kc48_second_14 -58;
-    pos @kc48_first_15 @kc48_second_18 -79;
-    pos @kc48_first_15 @kc48_second_19 -45;
-    pos @kc48_first_15 @kc48_second_21 -143;
-    pos @kc48_first_15 @kc48_second_28 -166;
-    pos @kc48_first_15 @kc48_second_29 -87;
-    pos @kc48_first_15 @kc48_second_30 -140;
-    pos @kc48_first_15 @kc48_second_31 -123;
-    pos @kc48_first_15 @kc48_second_32 -64;
-    pos @kc48_first_15 @kc48_second_33 -117;
-    pos @kc48_first_15 @kc48_second_34 -131;
-    pos @kc48_first_15 @kc48_second_35 -145;
-    pos @kc48_first_15 @kc48_second_37 -72;
-    pos @kc48_first_15 @kc48_second_39 -145;
-    pos @kc48_first_15 @kc48_second_40 -66;
-    pos @kc48_first_15 @kc48_second_44 -154;
-    pos @kc48_first_15 @kc48_second_45 -159;
-    pos @kc48_first_15 @kc48_second_47 -108;
-    pos @kc48_first_16 @kc48_second_2 -87;
-    pos @kc48_first_16 @kc48_second_9 -28;
-    pos @kc48_first_16 @kc48_second_12 -45;
-    pos @kc48_first_16 @kc48_second_13 -61;
-    pos @kc48_first_16 @kc48_second_18 -53;
-    pos @kc48_first_16 @kc48_second_27 -66;
-    pos @kc48_first_16 @kc48_second_28 -72;
-    pos @kc48_first_17 @kc48_second_10 -59;
-    pos @kc48_first_17 @kc48_second_23 -50;
-    pos @kc48_first_17 @kc48_second_25 -43;
-    pos @kc48_first_17 @kc48_second_31 -43;
-    pos @kc48_first_17 @kc48_second_35 -43;
-    pos @kc48_first_17 @kc48_second_38 -36;
-    pos @kc48_first_18 @kc48_second_13 -21;
-    pos @kc48_first_18 @kc48_second_38 -12;
-    pos @kc48_first_19 @kc48_second_12 -101;
-    pos @kc48_first_19 @kc48_second_13 -58;
-    pos @kc48_first_19 @kc48_second_16 -36;
-    pos @kc48_first_19 @kc48_second_17 -72;
-    pos @kc48_first_19 @kc48_second_46 -76;
-    pos @kc48_first_20 @kc48_second_12 -16;
-    pos @kc48_first_20 @kc48_second_16 -27;
-    pos @kc48_first_21 @kc48_second_2 -58;
-    pos @kc48_first_21 @kc48_second_9 -16;
-    pos @kc48_first_21 @kc48_second_12 -28;
-    pos @kc48_first_21 @kc48_second_13 -50;
-    pos @kc48_first_21 @kc48_second_30 -62;
-    pos @kc48_first_22 @kc48_second_2 -89;
-    pos @kc48_first_22 @kc48_second_9 -45;
-    pos @kc48_first_22 @kc48_second_30 -58;
-    pos @kc48_first_23 @kc48_second_3 -23;
-    pos @kc48_first_23 @kc48_second_12 -85;
-    pos @kc48_first_23 @kc48_second_13 -73;
-    pos @kc48_first_23 @kc48_second_16 -80;
-    pos @kc48_first_23 @kc48_second_37 -58;
-    pos @kc48_first_23 @kc48_second_38 -21;
-    pos @kc48_first_23 @kc48_second_40 -21;
-    pos @kc48_first_23 @kc48_second_46 -81;
-    pos @kc48_first_24 @kc48_second_3 -47;
-    pos @kc48_first_24 @kc48_second_12 -27;
-    pos @kc48_first_24 @kc48_second_16 -36;
-    pos @kc48_first_24 @kc48_second_46 -50;
-    pos @kc48_first_25 @kc48_second_1 -47;
-    pos @kc48_first_25 @kc48_second_3 -58;
-    pos @kc48_first_25 @kc48_second_10 -58;
-    pos @kc48_first_25 @kc48_second_28 -181;
-    pos @kc48_first_26 @kc48_second_2 -53;
-    pos @kc48_first_26 @kc48_second_4 -27;
-    pos @kc48_first_26 @kc48_second_9 -16;
-    pos @kc48_first_26 @kc48_second_12 -37;
-    pos @kc48_first_26 @kc48_second_15 -58;
-    pos @kc48_first_26 @kc48_second_16 -18;
-    pos @kc48_first_26 @kc48_second_46 -27;
-    pos @kc48_first_27 @kc48_second_2 -66;
-    pos @kc48_first_27 @kc48_second_4 -36;
-    pos @kc48_first_27 @kc48_second_9 -18;
-    pos @kc48_first_27 @kc48_second_12 -27;
-    pos @kc48_first_27 @kc48_second_15 -58;
-    pos @kc48_first_27 @kc48_second_16 -21;
-    pos @kc48_first_27 @kc48_second_30 -50;
-    pos @kc48_first_27 @kc48_second_34 -30;
-    pos @kc48_first_27 @kc48_second_46 -36;
-    pos @kc48_first_28 @kc48_second_12 -145;
-    pos @kc48_first_28 @kc48_second_16 -81;
-    pos @kc48_first_28 @kc48_second_38 -21;
-    pos @kc48_first_28 @kc48_second_46 -108;
-    pos @kc48_first_29 @kc48_second_10 -30;
-    pos @kc48_first_29 @kc48_second_12 -74;
-    pos @kc48_first_29 @kc48_second_13 -101;
-    pos @kc48_first_29 @kc48_second_14 -72;
-    pos @kc48_first_29 @kc48_second_17 -79;
-    pos @kc48_first_29 @kc48_second_25 -52;
-    pos @kc48_first_29 @kc48_second_26 -104;
-    pos @kc48_first_30 @kc48_second_1 -27;
-    pos @kc48_first_30 @kc48_second_2 -87;
-    pos @kc48_first_30 @kc48_second_3 -33;
-    pos @kc48_first_30 @kc48_second_7 -58;
-    pos @kc48_first_30 @kc48_second_9 -79;
-    pos @kc48_first_30 @kc48_second_10 -43;
-    pos @kc48_first_30 @kc48_second_14 -28;
-    pos @kc48_first_30 @kc48_second_18 -67;
-    pos @kc48_first_30 @kc48_second_21 -115;
-    pos @kc48_first_30 @kc48_second_22 -58;
-    pos @kc48_first_30 @kc48_second_23 -27;
-    pos @kc48_first_30 @kc48_second_25 -36;
-    pos @kc48_first_30 @kc48_second_28 -128;
-    pos @kc48_first_30 @kc48_second_29 -43;
-    pos @kc48_first_30 @kc48_second_31 -58;
-    pos @kc48_first_30 @kc48_second_34 -101;
-    pos @kc48_first_30 @kc48_second_35 -66;
+    @kc174_second_36 = [\afii10082 ];
+    @kc174_second_37 = [\afii10084 ];
+    @kc174_second_38 = [\afii10085 \uni0471 \afii10196 \uni0477 ];
+    @kc174_second_39 = [\afii10086 ];
+    @kc174_second_40 = [\afii10089 ];
+    @kc174_second_41 = [\afii10092 \uniA651 ];
+    @kc174_second_42 = [\afii10097 ];
+    @kc174_second_43 = [\uni046B ];
+    @kc174_second_44 = [\uni0467 \uniA659 \uniA65F ];
+    @kc174_second_45 = [\afii10195 ];
+    @kc174_second_46 = [\afii10041.old ];
+    @kc174_second_47 = [\comma \period ];
+    pos @kc174_first_1 @kc174_second_13 -18;
+    pos @kc174_first_2 @kc174_second_12 -7;
+    pos @kc174_first_2 @kc174_second_13 -30;
+    pos @kc174_first_3 @kc174_second_1 -41;
+    pos @kc174_first_3 @kc174_second_2 -108;
+    pos @kc174_first_3 @kc174_second_3 -36;
+    pos @kc174_first_3 @kc174_second_6 -36;
+    pos @kc174_first_3 @kc174_second_7 -70;
+    pos @kc174_first_3 @kc174_second_9 -79;
+    pos @kc174_first_3 @kc174_second_10 -30;
+    pos @kc174_first_3 @kc174_second_11 -29;
+    pos @kc174_first_3 @kc174_second_13 16;
+    pos @kc174_first_3 @kc174_second_14 -45;
+    pos @kc174_first_3 @kc174_second_17 21;
+    pos @kc174_first_3 @kc174_second_18 -70;
+    pos @kc174_first_3 @kc174_second_19 -18;
+    pos @kc174_first_3 @kc174_second_21 -104;
+    pos @kc174_first_3 @kc174_second_22 -36;
+    pos @kc174_first_3 @kc174_second_23 -28;
+    pos @kc174_first_3 @kc174_second_28 -145;
+    pos @kc174_first_3 @kc174_second_29 -66;
+    pos @kc174_first_3 @kc174_second_30 -129;
+    pos @kc174_first_3 @kc174_second_31 -104;
+    pos @kc174_first_3 @kc174_second_33 -67;
+    pos @kc174_first_3 @kc174_second_34 -101;
+    pos @kc174_first_3 @kc174_second_35 -119;
+    pos @kc174_first_3 @kc174_second_36 -108;
+    pos @kc174_first_3 @kc174_second_38 -27;
+    pos @kc174_first_3 @kc174_second_41 -36;
+    pos @kc174_first_3 @kc174_second_43 -79;
+    pos @kc174_first_3 @kc174_second_44 -138;
+    pos @kc174_first_3 @kc174_second_47 -87;
+    pos @kc174_first_4 @kc174_second_1 -104;
+    pos @kc174_first_4 @kc174_second_2 -94;
+    pos @kc174_first_4 @kc174_second_9 -130;
+    pos @kc174_first_4 @kc174_second_10 -51;
+    pos @kc174_first_4 @kc174_second_21 -133;
+    pos @kc174_first_4 @kc174_second_28 -179;
+    pos @kc174_first_4 @kc174_second_29 -131;
+    pos @kc174_first_4 @kc174_second_31 -159;
+    pos @kc174_first_4 @kc174_second_32 -115;
+    pos @kc174_first_4 @kc174_second_33 -141;
+    pos @kc174_first_4 @kc174_second_38 -139;
+    pos @kc174_first_4 @kc174_second_42 -150;
+    pos @kc174_first_5 @kc174_second_3 -66;
+    pos @kc174_first_5 @kc174_second_10 -62;
+    pos @kc174_first_5 @kc174_second_12 -52;
+    pos @kc174_first_5 @kc174_second_13 -79;
+    pos @kc174_first_5 @kc174_second_16 -52;
+    pos @kc174_first_5 @kc174_second_17 -64;
+    pos @kc174_first_5 @kc174_second_23 -43;
+    pos @kc174_first_5 @kc174_second_24 -62;
+    pos @kc174_first_5 @kc174_second_25 -53;
+    pos @kc174_first_5 @kc174_second_31 -28;
+    pos @kc174_first_5 @kc174_second_35 -21;
+    pos @kc174_first_5 @kc174_second_38 -21;
+    pos @kc174_first_5 @kc174_second_41 -80;
+    pos @kc174_first_6 @kc174_second_2 -43;
+    pos @kc174_first_6 @kc174_second_4 -12;
+    pos @kc174_first_6 @kc174_second_9 -7;
+    pos @kc174_first_6 @kc174_second_12 -16;
+    pos @kc174_first_6 @kc174_second_13 -27;
+    pos @kc174_first_6 @kc174_second_18 -20;
+    pos @kc174_first_6 @kc174_second_27 -21;
+    pos @kc174_first_6 @kc174_second_30 -25;
+    pos @kc174_first_7 @kc174_second_17 -43;
+    pos @kc174_first_8 @kc174_second_3 -27;
+    pos @kc174_first_8 @kc174_second_10 -35;
+    pos @kc174_first_8 @kc174_second_23 -27;
+    pos @kc174_first_8 @kc174_second_25 -36;
+    pos @kc174_first_8 @kc174_second_38 -14;
+    pos @kc174_first_9 @kc174_second_2 -21;
+    pos @kc174_first_9 @kc174_second_13 -62;
+    pos @kc174_first_10 @kc174_second_3 -27;
+    pos @kc174_first_10 @kc174_second_10 -21;
+    pos @kc174_first_10 @kc174_second_13 -14;
+    pos @kc174_first_10 @kc174_second_14 -31;
+    pos @kc174_first_10 @kc174_second_23 -36;
+    pos @kc174_first_10 @kc174_second_24 -21;
+    pos @kc174_first_10 @kc174_second_25 -21;
+    pos @kc174_first_10 @kc174_second_27 -12;
+    pos @kc174_first_11 @kc174_second_3 -30;
+    pos @kc174_first_11 @kc174_second_10 -28;
+    pos @kc174_first_11 @kc174_second_12 -7;
+    pos @kc174_first_11 @kc174_second_13 -36;
+    pos @kc174_first_11 @kc174_second_16 -21;
+    pos @kc174_first_11 @kc174_second_17 -27;
+    pos @kc174_first_11 @kc174_second_23 -21;
+    pos @kc174_first_11 @kc174_second_24 -18;
+    pos @kc174_first_11 @kc174_second_25 -14;
+    pos @kc174_first_11 @kc174_second_31 -14;
+    pos @kc174_first_11 @kc174_second_38 -21;
+    pos @kc174_first_11 @kc174_second_41 -65;
+    pos @kc174_first_11 @kc174_second_46 -27;
+    pos @kc174_first_12 @kc174_second_2 -79;
+    pos @kc174_first_12 @kc174_second_4 -35;
+    pos @kc174_first_12 @kc174_second_8 -21;
+    pos @kc174_first_12 @kc174_second_9 -16;
+    pos @kc174_first_12 @kc174_second_12 -36;
+    pos @kc174_first_12 @kc174_second_13 -103;
+    pos @kc174_first_12 @kc174_second_15 -50;
+    pos @kc174_first_12 @kc174_second_27 -58;
+    pos @kc174_first_12 @kc174_second_30 -45;
+    pos @kc174_first_12 @kc174_second_34 -27;
+    pos @kc174_first_12 @kc174_second_46 -21;
+    pos @kc174_first_13 @kc174_second_2 -94;
+    pos @kc174_first_13 @kc174_second_5 -50;
+    pos @kc174_first_13 @kc174_second_7 -57;
+    pos @kc174_first_13 @kc174_second_9 -51;
+    pos @kc174_first_13 @kc174_second_13 -31;
+    pos @kc174_first_13 @kc174_second_18 -51;
+    pos @kc174_first_13 @kc174_second_20 -108;
+    pos @kc174_first_13 @kc174_second_21 -72;
+    pos @kc174_first_13 @kc174_second_28 -101;
+    pos @kc174_first_13 @kc174_second_30 -79;
+    pos @kc174_first_13 @kc174_second_31 -21;
+    pos @kc174_first_13 @kc174_second_47 -129;
+    pos @kc174_first_14 @kc174_second_1 -50;
+    pos @kc174_first_14 @kc174_second_2 -80;
+    pos @kc174_first_14 @kc174_second_3 -45;
+    pos @kc174_first_14 @kc174_second_5 -64;
+    pos @kc174_first_14 @kc174_second_6 -43;
+    pos @kc174_first_14 @kc174_second_7 -79;
+    pos @kc174_first_14 @kc174_second_9 -79;
+    pos @kc174_first_14 @kc174_second_10 -36;
+    pos @kc174_first_14 @kc174_second_11 -36;
+    pos @kc174_first_14 @kc174_second_18 -79;
+    pos @kc174_first_14 @kc174_second_19 -30;
+    pos @kc174_first_14 @kc174_second_21 -108;
+    pos @kc174_first_14 @kc174_second_22 -43;
+    pos @kc174_first_14 @kc174_second_23 -37;
+    pos @kc174_first_14 @kc174_second_25 -27;
+    pos @kc174_first_14 @kc174_second_28 -131;
+    pos @kc174_first_14 @kc174_second_29 -79;
+    pos @kc174_first_14 @kc174_second_30 -101;
+    pos @kc174_first_14 @kc174_second_31 -96;
+    pos @kc174_first_14 @kc174_second_33 -101;
+    pos @kc174_first_14 @kc174_second_34 -101;
+    pos @kc174_first_14 @kc174_second_35 -101;
+    pos @kc174_first_14 @kc174_second_36 -94;
+    pos @kc174_first_14 @kc174_second_38 -21;
+    pos @kc174_first_14 @kc174_second_39 -115;
+    pos @kc174_first_14 @kc174_second_41 -43;
+    pos @kc174_first_14 @kc174_second_44 -108;
+    pos @kc174_first_14 @kc174_second_47 -81;
+    pos @kc174_first_15 @kc174_second_1 -81;
+    pos @kc174_first_15 @kc174_second_2 -122;
+    pos @kc174_first_15 @kc174_second_3 -55;
+    pos @kc174_first_15 @kc174_second_5 -72;
+    pos @kc174_first_15 @kc174_second_7 -86;
+    pos @kc174_first_15 @kc174_second_9 -123;
+    pos @kc174_first_15 @kc174_second_10 -81;
+    pos @kc174_first_15 @kc174_second_11 -62;
+    pos @kc174_first_15 @kc174_second_12 27;
+    pos @kc174_first_15 @kc174_second_14 -58;
+    pos @kc174_first_15 @kc174_second_18 -79;
+    pos @kc174_first_15 @kc174_second_19 -45;
+    pos @kc174_first_15 @kc174_second_21 -143;
+    pos @kc174_first_15 @kc174_second_28 -166;
+    pos @kc174_first_15 @kc174_second_29 -87;
+    pos @kc174_first_15 @kc174_second_30 -140;
+    pos @kc174_first_15 @kc174_second_31 -123;
+    pos @kc174_first_15 @kc174_second_32 -64;
+    pos @kc174_first_15 @kc174_second_33 -117;
+    pos @kc174_first_15 @kc174_second_34 -131;
+    pos @kc174_first_15 @kc174_second_35 -145;
+    pos @kc174_first_15 @kc174_second_37 -72;
+    pos @kc174_first_15 @kc174_second_39 -145;
+    pos @kc174_first_15 @kc174_second_40 -66;
+    pos @kc174_first_15 @kc174_second_44 -154;
+    pos @kc174_first_15 @kc174_second_45 -159;
+    pos @kc174_first_15 @kc174_second_47 -108;
+    pos @kc174_first_16 @kc174_second_2 -87;
+    pos @kc174_first_16 @kc174_second_9 -28;
+    pos @kc174_first_16 @kc174_second_12 -45;
+    pos @kc174_first_16 @kc174_second_13 -61;
+    pos @kc174_first_16 @kc174_second_18 -53;
+    pos @kc174_first_16 @kc174_second_27 -66;
+    pos @kc174_first_16 @kc174_second_28 -72;
+    pos @kc174_first_17 @kc174_second_10 -59;
+    pos @kc174_first_17 @kc174_second_23 -50;
+    pos @kc174_first_17 @kc174_second_25 -43;
+    pos @kc174_first_17 @kc174_second_31 -43;
+    pos @kc174_first_17 @kc174_second_35 -43;
+    pos @kc174_first_17 @kc174_second_38 -36;
+    pos @kc174_first_18 @kc174_second_13 -21;
+    pos @kc174_first_18 @kc174_second_38 -12;
+    pos @kc174_first_19 @kc174_second_12 -101;
+    pos @kc174_first_19 @kc174_second_13 -58;
+    pos @kc174_first_19 @kc174_second_16 -36;
+    pos @kc174_first_19 @kc174_second_17 -72;
+    pos @kc174_first_19 @kc174_second_46 -76;
+    pos @kc174_first_20 @kc174_second_12 -16;
+    pos @kc174_first_20 @kc174_second_16 -27;
+    pos @kc174_first_21 @kc174_second_2 -58;
+    pos @kc174_first_21 @kc174_second_9 -16;
+    pos @kc174_first_21 @kc174_second_12 -28;
+    pos @kc174_first_21 @kc174_second_13 -50;
+    pos @kc174_first_21 @kc174_second_30 -62;
+    pos @kc174_first_22 @kc174_second_2 -89;
+    pos @kc174_first_22 @kc174_second_9 -45;
+    pos @kc174_first_22 @kc174_second_30 -58;
+    pos @kc174_first_23 @kc174_second_3 -23;
+    pos @kc174_first_23 @kc174_second_12 -85;
+    pos @kc174_first_23 @kc174_second_13 -73;
+    pos @kc174_first_23 @kc174_second_16 -80;
+    pos @kc174_first_23 @kc174_second_37 -58;
+    pos @kc174_first_23 @kc174_second_38 -21;
+    pos @kc174_first_23 @kc174_second_40 -21;
+    pos @kc174_first_23 @kc174_second_46 -81;
+    pos @kc174_first_24 @kc174_second_3 -47;
+    pos @kc174_first_24 @kc174_second_12 -27;
+    pos @kc174_first_24 @kc174_second_16 -36;
+    pos @kc174_first_24 @kc174_second_46 -50;
+    pos @kc174_first_25 @kc174_second_1 -47;
+    pos @kc174_first_25 @kc174_second_3 -58;
+    pos @kc174_first_25 @kc174_second_10 -58;
+    pos @kc174_first_25 @kc174_second_28 -181;
+    pos @kc174_first_26 @kc174_second_2 -53;
+    pos @kc174_first_26 @kc174_second_4 -27;
+    pos @kc174_first_26 @kc174_second_9 -16;
+    pos @kc174_first_26 @kc174_second_12 -37;
+    pos @kc174_first_26 @kc174_second_15 -58;
+    pos @kc174_first_26 @kc174_second_16 -18;
+    pos @kc174_first_26 @kc174_second_46 -27;
+    pos @kc174_first_27 @kc174_second_2 -66;
+    pos @kc174_first_27 @kc174_second_4 -36;
+    pos @kc174_first_27 @kc174_second_9 -18;
+    pos @kc174_first_27 @kc174_second_12 -27;
+    pos @kc174_first_27 @kc174_second_15 -58;
+    pos @kc174_first_27 @kc174_second_16 -21;
+    pos @kc174_first_27 @kc174_second_30 -50;
+    pos @kc174_first_27 @kc174_second_34 -30;
+    pos @kc174_first_27 @kc174_second_46 -36;
+    pos @kc174_first_28 @kc174_second_12 -145;
+    pos @kc174_first_28 @kc174_second_16 -81;
+    pos @kc174_first_28 @kc174_second_38 -21;
+    pos @kc174_first_28 @kc174_second_46 -108;
+    pos @kc174_first_29 @kc174_second_10 -30;
+    pos @kc174_first_29 @kc174_second_12 -74;
+    pos @kc174_first_29 @kc174_second_13 -101;
+    pos @kc174_first_29 @kc174_second_14 -72;
+    pos @kc174_first_29 @kc174_second_17 -79;
+    pos @kc174_first_29 @kc174_second_25 -52;
+    pos @kc174_first_29 @kc174_second_26 -104;
+    pos @kc174_first_30 @kc174_second_1 -27;
+    pos @kc174_first_30 @kc174_second_2 -87;
+    pos @kc174_first_30 @kc174_second_3 -33;
+    pos @kc174_first_30 @kc174_second_7 -58;
+    pos @kc174_first_30 @kc174_second_9 -79;
+    pos @kc174_first_30 @kc174_second_10 -43;
+    pos @kc174_first_30 @kc174_second_14 -28;
+    pos @kc174_first_30 @kc174_second_18 -67;
+    pos @kc174_first_30 @kc174_second_21 -115;
+    pos @kc174_first_30 @kc174_second_22 -58;
+    pos @kc174_first_30 @kc174_second_23 -27;
+    pos @kc174_first_30 @kc174_second_25 -36;
+    pos @kc174_first_30 @kc174_second_28 -128;
+    pos @kc174_first_30 @kc174_second_29 -43;
+    pos @kc174_first_30 @kc174_second_31 -58;
+    pos @kc174_first_30 @kc174_second_34 -101;
+    pos @kc174_first_30 @kc174_second_35 -66;
   subtable;
-    @kc49_first_1 = [\A \Agrave \Aacute \Acircumflex \Atilde \Adieresis \Aring \Amacron \Abreve 
+    @kc175_first_1 = [\A \Agrave \Aacute \Acircumflex \Atilde \Adieresis \Aring \Amacron \Abreve 
 	\Aogonek ];
-    @kc49_first_2 = [\B ];
-    @kc49_first_3 = [\C \Ccedilla \Cacute \Ccircumflex \Cdotaccent \Ccaron ];
-    @kc49_first_4 = [\D \Eth \Dcaron ];
-    @kc49_first_5 = [\F ];
-    @kc49_first_6 = [\N \Ntilde \Nacute \Ncommaaccent \Eng ];
-    @kc49_first_7 = [\J \Jcircumflex ];
-    @kc49_first_8 = [\K \Kcommaaccent ];
-    @kc49_first_9 = [\L \Lslash \Lacute ];
-    @kc49_first_10 = [\M ];
-    @kc49_first_11 = [\O \Ograve \Oacute \Ocircumflex \Otilde \Odieresis \Omacron \Obreve 
+    @kc175_first_2 = [\B ];
+    @kc175_first_3 = [\C \Ccedilla \Cacute \Ccircumflex \Cdotaccent \Ccaron ];
+    @kc175_first_4 = [\D \Eth \Dcaron ];
+    @kc175_first_5 = [\F ];
+    @kc175_first_6 = [\N \Ntilde \Nacute \Ncommaaccent \Eng ];
+    @kc175_first_7 = [\J \Jcircumflex ];
+    @kc175_first_8 = [\K \Kcommaaccent ];
+    @kc175_first_9 = [\L \Lslash \Lacute ];
+    @kc175_first_10 = [\M ];
+    @kc175_first_11 = [\O \Ograve \Oacute \Ocircumflex \Otilde \Odieresis \Omacron \Obreve 
 	\Ohungarumlaut ];
-    @kc49_first_12 = [\P ];
-    @kc49_first_13 = [\Q ];
-    @kc49_first_14 = [\R \Racute \Rcommaaccent ];
-    @kc49_first_15 = [\S \Sacute \Scircumflex \Scedilla \Scaron \Scommaaccent ];
-    @kc49_first_16 = [\T \Tcommaaccent \Tcaron ];
-    @kc49_first_17 = [\U \Ugrave \Uacute \Ucircumflex \Udieresis \Utilde \Umacron \Ubreve \Uring 
+    @kc175_first_12 = [\P ];
+    @kc175_first_13 = [\Q ];
+    @kc175_first_14 = [\R \Racute \Rcommaaccent ];
+    @kc175_first_15 = [\S \Sacute \Scircumflex \Scedilla \Scaron \Scommaaccent ];
+    @kc175_first_16 = [\T \Tcommaaccent \Tcaron ];
+    @kc175_first_17 = [\U \Ugrave \Uacute \Ucircumflex \Udieresis \Utilde \Umacron \Ubreve \Uring 
 	\Uhungarumlaut \Uogonek ];
-    @kc49_first_18 = [\V \W \Wcircumflex ];
-    @kc49_first_19 = [\X ];
-    @kc49_first_20 = [\Y \Yacute \Ydieresis \uni0232 ];
-    @kc49_first_21 = [\Thorn ];
-    @kc49_first_22 = [\a \aacute \agrave \acircumflex \atilde \adieresis \aring \amacron \abreve 
+    @kc175_first_18 = [\V \W \Wcircumflex ];
+    @kc175_first_19 = [\X ];
+    @kc175_first_20 = [\Y \Yacute \Ydieresis \uni0232 ];
+    @kc175_first_21 = [\Thorn ];
+    @kc175_first_22 = [\a \aacute \agrave \acircumflex \atilde \adieresis \aring \amacron \abreve 
 	\aogonek ];
-    @kc49_first_23 = [\b \o \p \oacute \ograve \ocircumflex \otilde \odieresis \omacron \obreve 
+    @kc175_first_23 = [\b \o \p \oacute \ograve \ocircumflex \otilde \odieresis \omacron \obreve 
 	\ohungarumlaut ];
-    @kc49_first_24 = [\h \m \n \ntilde \hcircumflex \hbar \nacute \ncommaaccent \ncaron \napostrophe ];
-    @kc49_first_25 = [\k \kgreenlandic \kcommaaccent ];
-    @kc49_first_26 = [\r \racute \rcommaaccent \rcaron ];
-    @kc49_first_27 = [\v \w \wcircumflex ];
-    @kc49_first_28 = [\x ];
-    @kc49_first_29 = [\y \yacute \ydieresis \uni0233 ];
-    @kc49_first_30 = [\quoteleft \quotedblleft ];
-    @kc49_second_1 = [\comma \period \ellipsis ];
-    @kc49_second_2 = [\A \Agrave \Aacute \Acircumflex \Atilde \Adieresis \Aring \Amacron \Abreve 
+    @kc175_first_24 = [\h \m \n \ntilde \hcircumflex \hbar \nacute \ncommaaccent \ncaron \napostrophe ];
+    @kc175_first_25 = [\k \kgreenlandic \kcommaaccent ];
+    @kc175_first_26 = [\r \racute \rcommaaccent \rcaron ];
+    @kc175_first_27 = [\v \w \wcircumflex ];
+    @kc175_first_28 = [\x ];
+    @kc175_first_29 = [\y \yacute \ydieresis \uni0233 ];
+    @kc175_first_30 = [\quoteleft \quotedblleft ];
+    @kc175_second_1 = [\comma \period \ellipsis ];
+    @kc175_second_2 = [\A \Agrave \Aacute \Acircumflex \Atilde \Adieresis \Aring \Amacron \Abreve 
 	\Aogonek ];
-    @kc49_second_3 = [\C \G \Ccedilla \Cacute \Ccircumflex \Cdotaccent \Ccaron \Gcircumflex \Gbreve 
+    @kc175_second_3 = [\C \G \Ccedilla \Cacute \Ccircumflex \Cdotaccent \Ccaron \Gcircumflex \Gbreve 
 	\Gdotaccent \Gcommaaccent ];
-    @kc49_second_4 = [\J \Jcircumflex ];
-    @kc49_second_5 = [\M ];
-    @kc49_second_6 = [\O \Q \Ograve \Oacute \Ocircumflex \Otilde \Odieresis \Omacron \Obreve 
+    @kc175_second_4 = [\J \Jcircumflex ];
+    @kc175_second_5 = [\M ];
+    @kc175_second_6 = [\O \Q \Ograve \Oacute \Ocircumflex \Otilde \Odieresis \Omacron \Obreve 
 	\Ohungarumlaut \OE ];
-    @kc49_second_7 = [\T \Tcommaaccent \Tcaron ];
-    @kc49_second_8 = [\U \Ugrave \Uacute \Ucircumflex \Udieresis \Utilde \Umacron \Ubreve \Uring 
+    @kc175_second_7 = [\T \Tcommaaccent \Tcaron ];
+    @kc175_second_8 = [\U \Ugrave \Uacute \Ucircumflex \Udieresis \Utilde \Umacron \Ubreve \Uring 
 	\Uhungarumlaut \Uogonek ];
-    @kc49_second_9 = [\V \W \Wcircumflex ];
-    @kc49_second_10 = [\X ];
-    @kc49_second_11 = [\Y \Yacute \Ydieresis \uni0232 ];
-    @kc49_second_12 = [\AE ];
-    @kc49_second_13 = [\a \aacute \aogonek \ae ];
-    @kc49_second_14 = [\agrave \acircumflex \atilde \adieresis \aring \amacron \abreve ];
-    @kc49_second_15 = [\c \d \e \o \ccedilla \dcaron \dcroat \eacute \eogonek \oacute \oe ];
-    @kc49_second_16 = [\egrave \ecircumflex \edieresis \emacron \ebreve \edotaccent \ecaron \cacute 
+    @kc175_second_9 = [\V \W \Wcircumflex ];
+    @kc175_second_10 = [\X ];
+    @kc175_second_11 = [\Y \Yacute \Ydieresis \uni0232 ];
+    @kc175_second_12 = [\AE ];
+    @kc175_second_13 = [\a \aacute \aogonek \ae ];
+    @kc175_second_14 = [\agrave \acircumflex \atilde \adieresis \aring \amacron \abreve ];
+    @kc175_second_15 = [\c \d \e \o \ccedilla \dcaron \dcroat \eacute \eogonek \oacute \oe ];
+    @kc175_second_16 = [\egrave \ecircumflex \edieresis \emacron \ebreve \edotaccent \ecaron \cacute 
 	\cdotaccent \ccircumflex \ccaron \ograve \ocircumflex \otilde 
 	\odieresis \omacron \obreve \ohungarumlaut ];
-    @kc49_second_17 = [\g ];
-    @kc49_second_18 = [\i \n \dotlessi \iacute \nacute ];
-    @kc49_second_19 = [\j \jcircumflex \uni0237 ];
-    @kc49_second_20 = [\u \uacute ];
-    @kc49_second_21 = [\v \w \wcircumflex ];
-    @kc49_second_22 = [\x ];
-    @kc49_second_23 = [\y \yacute ];
-    @kc49_second_24 = [\quoteright \quotedblright ];
-    @kc49_second_25 = [\s \sacute \scircumflex \scedilla \scaron \scommaaccent ];
-    pos @kc49_first_1 @kc49_second_3 -51;
-    pos @kc49_first_1 @kc49_second_6 -53;
-    pos @kc49_first_1 @kc49_second_7 -56;
-    pos @kc49_first_1 @kc49_second_8 -49;
-    pos @kc49_first_1 @kc49_second_9 -81;
-    pos @kc49_first_1 @kc49_second_11 -108;
-    pos @kc49_first_1 @kc49_second_15 -21;
-    pos @kc49_first_1 @kc49_second_16 -21;
-    pos @kc49_first_1 @kc49_second_21 -56;
-    pos @kc49_first_1 @kc49_second_23 -60;
-    pos @kc49_first_1 @kc49_second_24 -119;
-    pos @kc49_first_2 @kc49_second_2 -14;
-    pos @kc49_first_2 @kc49_second_9 -38;
-    pos @kc49_first_2 @kc49_second_11 -62;
-    pos @kc49_first_2 @kc49_second_12 -62;
-    pos @kc49_first_3 @kc49_second_2 -7;
-    pos @kc49_first_3 @kc49_second_12 -130;
-    pos @kc49_first_4 @kc49_second_2 -61;
-    pos @kc49_first_4 @kc49_second_9 -43;
-    pos @kc49_first_4 @kc49_second_10 -70;
-    pos @kc49_first_4 @kc49_second_11 -64;
-    pos @kc49_first_4 @kc49_second_12 -117;
-    pos @kc49_first_5 @kc49_second_1 -113;
-    pos @kc49_first_5 @kc49_second_2 -57;
-    pos @kc49_first_5 @kc49_second_4 -37;
-    pos @kc49_first_5 @kc49_second_6 -18;
-    pos @kc49_first_5 @kc49_second_12 -135;
-    pos @kc49_first_5 @kc49_second_13 -74;
-    pos @kc49_first_5 @kc49_second_14 -70;
-    pos @kc49_first_5 @kc49_second_15 -72;
-    pos @kc49_first_5 @kc49_second_16 -57;
-    pos @kc49_first_5 @kc49_second_17 -88;
-    pos @kc49_first_5 @kc49_second_19 -18;
-    pos @kc49_first_6 @kc49_second_1 -21;
-    pos @kc49_first_6 @kc49_second_2 -28;
-    pos @kc49_first_6 @kc49_second_3 -31;
-    pos @kc49_first_6 @kc49_second_4 -23;
-    pos @kc49_first_6 @kc49_second_6 -32;
-    pos @kc49_first_6 @kc49_second_12 -88;
-    pos @kc49_first_6 @kc49_second_13 -21;
-    pos @kc49_first_6 @kc49_second_14 -21;
-    pos @kc49_first_6 @kc49_second_15 -36;
-    pos @kc49_first_6 @kc49_second_16 -36;
-    pos @kc49_first_7 @kc49_second_1 -27;
-    pos @kc49_first_7 @kc49_second_2 -28;
-    pos @kc49_first_7 @kc49_second_5 -7;
-    pos @kc49_first_7 @kc49_second_12 -87;
-    pos @kc49_first_7 @kc49_second_13 -7;
-    pos @kc49_first_8 @kc49_second_3 -115;
-    pos @kc49_first_8 @kc49_second_4 -16;
-    pos @kc49_first_8 @kc49_second_6 -101;
-    pos @kc49_first_8 @kc49_second_8 -66;
-    pos @kc49_first_8 @kc49_second_9 -43;
-    pos @kc49_first_8 @kc49_second_15 -29;
-    pos @kc49_first_8 @kc49_second_16 -29;
-    pos @kc49_first_8 @kc49_second_20 -58;
-    pos @kc49_first_8 @kc49_second_23 -72;
-    pos @kc49_first_8 @kc49_second_25 -14;
-    pos @kc49_first_9 @kc49_second_6 -21;
-    pos @kc49_first_9 @kc49_second_7 -62;
-    pos @kc49_first_9 @kc49_second_8 -23;
-    pos @kc49_first_9 @kc49_second_9 -83;
-    pos @kc49_first_9 @kc49_second_11 -95;
-    pos @kc49_first_9 @kc49_second_23 -55;
-    pos @kc49_first_9 @kc49_second_24 -88;
-    pos @kc49_first_10 @kc49_second_6 -19;
-    pos @kc49_first_10 @kc49_second_8 -9;
-    pos @kc49_first_10 @kc49_second_11 -21;
-    pos @kc49_first_10 @kc49_second_15 -7;
-    pos @kc49_first_10 @kc49_second_16 -7;
-    pos @kc49_first_10 @kc49_second_23 -21;
-    pos @kc49_first_11 @kc49_second_2 -62;
-    pos @kc49_first_11 @kc49_second_5 -43;
-    pos @kc49_first_11 @kc49_second_7 -10;
-    pos @kc49_first_11 @kc49_second_9 -58;
-    pos @kc49_first_11 @kc49_second_10 -58;
-    pos @kc49_first_11 @kc49_second_11 -67;
-    pos @kc49_first_11 @kc49_second_12 -117;
-    pos @kc49_first_12 @kc49_second_1 -104;
-    pos @kc49_first_12 @kc49_second_2 -67;
-    pos @kc49_first_12 @kc49_second_4 -62;
-    pos @kc49_first_12 @kc49_second_9 -18;
-    pos @kc49_first_12 @kc49_second_11 -55;
-    pos @kc49_first_12 @kc49_second_12 -138;
-    pos @kc49_first_12 @kc49_second_13 -42;
-    pos @kc49_first_12 @kc49_second_14 -30;
-    pos @kc49_first_12 @kc49_second_15 -40;
-    pos @kc49_first_12 @kc49_second_16 -35;
-    pos @kc49_first_12 @kc49_second_17 -51;
-    pos @kc49_first_12 @kc49_second_25 -28;
-    pos @kc49_first_13 @kc49_second_1 -90;
-    pos @kc49_first_13 @kc49_second_8 -31;
-    pos @kc49_first_14 @kc49_second_3 -27;
-    pos @kc49_first_14 @kc49_second_6 -68;
-    pos @kc49_first_14 @kc49_second_7 -21;
-    pos @kc49_first_14 @kc49_second_8 -57;
-    pos @kc49_first_14 @kc49_second_9 -73;
-    pos @kc49_first_14 @kc49_second_11 -81;
-    pos @kc49_first_14 @kc49_second_15 -27;
-    pos @kc49_first_14 @kc49_second_16 -27;
-    pos @kc49_first_14 @kc49_second_23 -55;
-    pos @kc49_first_15 @kc49_second_2 -28;
-    pos @kc49_first_15 @kc49_second_8 -21;
-    pos @kc49_first_15 @kc49_second_9 -23;
-    pos @kc49_first_15 @kc49_second_11 -25;
-    pos @kc49_first_15 @kc49_second_12 -48;
-    pos @kc49_first_16 @kc49_second_1 -124;
-    pos @kc49_first_16 @kc49_second_2 -66;
-    pos @kc49_first_16 @kc49_second_4 -66;
-    pos @kc49_first_16 @kc49_second_6 -47;
-    pos @kc49_first_16 @kc49_second_11 21;
-    pos @kc49_first_16 @kc49_second_12 -127;
-    pos @kc49_first_16 @kc49_second_13 -82;
-    pos @kc49_first_16 @kc49_second_14 -66;
-    pos @kc49_first_16 @kc49_second_15 -96;
-    pos @kc49_first_16 @kc49_second_16 -86;
-    pos @kc49_first_16 @kc49_second_17 -114;
-    pos @kc49_first_16 @kc49_second_19 -18;
-    pos @kc49_first_16 @kc49_second_20 -36;
-    pos @kc49_first_17 @kc49_second_2 -47;
-    pos @kc49_first_17 @kc49_second_3 -27;
-    pos @kc49_first_17 @kc49_second_5 -7;
-    pos @kc49_first_17 @kc49_second_6 -32;
-    pos @kc49_first_17 @kc49_second_12 -78;
-    pos @kc49_first_17 @kc49_second_13 -43;
-    pos @kc49_first_17 @kc49_second_15 -36;
-    pos @kc49_first_17 @kc49_second_16 -36;
-    pos @kc49_first_17 @kc49_second_17 -62;
-    pos @kc49_first_17 @kc49_second_25 -47;
-    pos @kc49_first_18 @kc49_second_1 -141;
-    pos @kc49_first_18 @kc49_second_2 -89;
-    pos @kc49_first_18 @kc49_second_3 -60;
-    pos @kc49_first_18 @kc49_second_4 -108;
-    pos @kc49_first_18 @kc49_second_6 -60;
-    pos @kc49_first_18 @kc49_second_12 -215;
-    pos @kc49_first_18 @kc49_second_13 -93;
-    pos @kc49_first_18 @kc49_second_14 -66;
-    pos @kc49_first_18 @kc49_second_15 -87;
-    pos @kc49_first_18 @kc49_second_16 -82;
-    pos @kc49_first_18 @kc49_second_17 -107;
-    pos @kc49_first_18 @kc49_second_18 -31;
-    pos @kc49_first_18 @kc49_second_19 -31;
-    pos @kc49_first_18 @kc49_second_20 -55;
-    pos @kc49_first_18 @kc49_second_23 -51;
-    pos @kc49_first_18 @kc49_second_25 -102;
-    pos @kc49_first_19 @kc49_second_3 -55;
-    pos @kc49_first_19 @kc49_second_6 -55;
-    pos @kc49_first_19 @kc49_second_15 -31;
-    pos @kc49_first_19 @kc49_second_16 -31;
-    pos @kc49_first_20 @kc49_second_1 -100;
-    pos @kc49_first_20 @kc49_second_2 -96;
-    pos @kc49_first_20 @kc49_second_3 -66;
-    pos @kc49_first_20 @kc49_second_4 -120;
-    pos @kc49_first_20 @kc49_second_6 -80;
-    pos @kc49_first_20 @kc49_second_12 -141;
-    pos @kc49_first_20 @kc49_second_13 -86;
-    pos @kc49_first_20 @kc49_second_14 -72;
-    pos @kc49_first_20 @kc49_second_15 -100;
-    pos @kc49_first_20 @kc49_second_16 -89;
-    pos @kc49_first_20 @kc49_second_17 -96;
-    pos @kc49_first_20 @kc49_second_18 -55;
-    pos @kc49_first_20 @kc49_second_19 -21;
-    pos @kc49_first_20 @kc49_second_20 -72;
-    pos @kc49_first_20 @kc49_second_21 -83;
-    pos @kc49_first_20 @kc49_second_23 -74;
-    pos @kc49_first_21 @kc49_second_2 -94;
-    pos @kc49_first_21 @kc49_second_12 -86;
-    pos @kc49_first_22 @kc49_second_15 -21;
-    pos @kc49_first_22 @kc49_second_19 -81;
-    pos @kc49_first_22 @kc49_second_20 -27;
-    pos @kc49_first_22 @kc49_second_21 -47;
-    pos @kc49_first_22 @kc49_second_23 -39;
-    pos @kc49_first_23 @kc49_second_19 -85;
-    pos @kc49_first_23 @kc49_second_21 -35;
-    pos @kc49_first_23 @kc49_second_22 -62;
-    pos @kc49_first_23 @kc49_second_23 -16;
-    pos @kc49_first_24 @kc49_second_20 -14;
-    pos @kc49_first_24 @kc49_second_23 -27;
-    pos @kc49_first_25 @kc49_second_13 -12;
-    pos @kc49_first_25 @kc49_second_14 -12;
-    pos @kc49_first_25 @kc49_second_15 -51;
-    pos @kc49_first_25 @kc49_second_16 -51;
-    pos @kc49_first_25 @kc49_second_19 -86;
-    pos @kc49_first_25 @kc49_second_21 -21;
-    pos @kc49_first_26 @kc49_second_1 -51;
-    pos @kc49_first_26 @kc49_second_15 -21;
-    pos @kc49_first_26 @kc49_second_17 -28;
-    pos @kc49_first_26 @kc49_second_19 -50;
-    pos @kc49_first_27 @kc49_second_1 -62;
-    pos @kc49_first_27 @kc49_second_13 -50;
-    pos @kc49_first_27 @kc49_second_14 -50;
-    pos @kc49_first_27 @kc49_second_15 -39;
-    pos @kc49_first_27 @kc49_second_16 -39;
-    pos @kc49_first_27 @kc49_second_17 -45;
-    pos @kc49_first_27 @kc49_second_19 -43;
-    pos @kc49_first_28 @kc49_second_15 -47;
-    pos @kc49_first_28 @kc49_second_16 -47;
-    pos @kc49_first_29 @kc49_second_1 -70;
-    pos @kc49_first_29 @kc49_second_13 -44;
-    pos @kc49_first_29 @kc49_second_14 -44;
-    pos @kc49_first_29 @kc49_second_15 -46;
-    pos @kc49_first_29 @kc49_second_16 -46;
-    pos @kc49_first_29 @kc49_second_17 -62;
-    pos @kc49_first_29 @kc49_second_25 -21;
-    pos @kc49_first_30 @kc49_second_2 -141;
-    pos @kc49_first_30 @kc49_second_4 -160;
-    pos @kc49_first_30 @kc49_second_12 -182;
+    @kc175_second_17 = [\g ];
+    @kc175_second_18 = [\i \n \dotlessi \iacute \nacute ];
+    @kc175_second_19 = [\j \jcircumflex \uni0237 ];
+    @kc175_second_20 = [\u \uacute ];
+    @kc175_second_21 = [\v \w \wcircumflex ];
+    @kc175_second_22 = [\x ];
+    @kc175_second_23 = [\y \yacute ];
+    @kc175_second_24 = [\quoteright \quotedblright ];
+    @kc175_second_25 = [\s \sacute \scircumflex \scedilla \scaron \scommaaccent ];
+    pos @kc175_first_1 @kc175_second_3 -51;
+    pos @kc175_first_1 @kc175_second_6 -53;
+    pos @kc175_first_1 @kc175_second_7 -56;
+    pos @kc175_first_1 @kc175_second_8 -49;
+    pos @kc175_first_1 @kc175_second_9 -81;
+    pos @kc175_first_1 @kc175_second_11 -108;
+    pos @kc175_first_1 @kc175_second_15 -21;
+    pos @kc175_first_1 @kc175_second_16 -21;
+    pos @kc175_first_1 @kc175_second_21 -56;
+    pos @kc175_first_1 @kc175_second_23 -60;
+    pos @kc175_first_1 @kc175_second_24 -119;
+    pos @kc175_first_2 @kc175_second_2 -14;
+    pos @kc175_first_2 @kc175_second_9 -38;
+    pos @kc175_first_2 @kc175_second_11 -62;
+    pos @kc175_first_2 @kc175_second_12 -62;
+    pos @kc175_first_3 @kc175_second_2 -7;
+    pos @kc175_first_3 @kc175_second_12 -130;
+    pos @kc175_first_4 @kc175_second_2 -61;
+    pos @kc175_first_4 @kc175_second_9 -43;
+    pos @kc175_first_4 @kc175_second_10 -70;
+    pos @kc175_first_4 @kc175_second_11 -64;
+    pos @kc175_first_4 @kc175_second_12 -117;
+    pos @kc175_first_5 @kc175_second_1 -113;
+    pos @kc175_first_5 @kc175_second_2 -57;
+    pos @kc175_first_5 @kc175_second_4 -37;
+    pos @kc175_first_5 @kc175_second_6 -18;
+    pos @kc175_first_5 @kc175_second_12 -135;
+    pos @kc175_first_5 @kc175_second_13 -74;
+    pos @kc175_first_5 @kc175_second_14 -70;
+    pos @kc175_first_5 @kc175_second_15 -72;
+    pos @kc175_first_5 @kc175_second_16 -57;
+    pos @kc175_first_5 @kc175_second_17 -88;
+    pos @kc175_first_5 @kc175_second_19 -18;
+    pos @kc175_first_6 @kc175_second_1 -21;
+    pos @kc175_first_6 @kc175_second_2 -28;
+    pos @kc175_first_6 @kc175_second_3 -31;
+    pos @kc175_first_6 @kc175_second_4 -23;
+    pos @kc175_first_6 @kc175_second_6 -32;
+    pos @kc175_first_6 @kc175_second_12 -88;
+    pos @kc175_first_6 @kc175_second_13 -21;
+    pos @kc175_first_6 @kc175_second_14 -21;
+    pos @kc175_first_6 @kc175_second_15 -36;
+    pos @kc175_first_6 @kc175_second_16 -36;
+    pos @kc175_first_7 @kc175_second_1 -27;
+    pos @kc175_first_7 @kc175_second_2 -28;
+    pos @kc175_first_7 @kc175_second_5 -7;
+    pos @kc175_first_7 @kc175_second_12 -87;
+    pos @kc175_first_7 @kc175_second_13 -7;
+    pos @kc175_first_8 @kc175_second_3 -115;
+    pos @kc175_first_8 @kc175_second_4 -16;
+    pos @kc175_first_8 @kc175_second_6 -101;
+    pos @kc175_first_8 @kc175_second_8 -66;
+    pos @kc175_first_8 @kc175_second_9 -43;
+    pos @kc175_first_8 @kc175_second_15 -29;
+    pos @kc175_first_8 @kc175_second_16 -29;
+    pos @kc175_first_8 @kc175_second_20 -58;
+    pos @kc175_first_8 @kc175_second_23 -72;
+    pos @kc175_first_8 @kc175_second_25 -14;
+    pos @kc175_first_9 @kc175_second_6 -21;
+    pos @kc175_first_9 @kc175_second_7 -62;
+    pos @kc175_first_9 @kc175_second_8 -23;
+    pos @kc175_first_9 @kc175_second_9 -83;
+    pos @kc175_first_9 @kc175_second_11 -95;
+    pos @kc175_first_9 @kc175_second_23 -55;
+    pos @kc175_first_9 @kc175_second_24 -88;
+    pos @kc175_first_10 @kc175_second_6 -19;
+    pos @kc175_first_10 @kc175_second_8 -9;
+    pos @kc175_first_10 @kc175_second_11 -21;
+    pos @kc175_first_10 @kc175_second_15 -7;
+    pos @kc175_first_10 @kc175_second_16 -7;
+    pos @kc175_first_10 @kc175_second_23 -21;
+    pos @kc175_first_11 @kc175_second_2 -62;
+    pos @kc175_first_11 @kc175_second_5 -43;
+    pos @kc175_first_11 @kc175_second_7 -10;
+    pos @kc175_first_11 @kc175_second_9 -58;
+    pos @kc175_first_11 @kc175_second_10 -58;
+    pos @kc175_first_11 @kc175_second_11 -67;
+    pos @kc175_first_11 @kc175_second_12 -117;
+    pos @kc175_first_12 @kc175_second_1 -104;
+    pos @kc175_first_12 @kc175_second_2 -67;
+    pos @kc175_first_12 @kc175_second_4 -62;
+    pos @kc175_first_12 @kc175_second_9 -18;
+    pos @kc175_first_12 @kc175_second_11 -55;
+    pos @kc175_first_12 @kc175_second_12 -138;
+    pos @kc175_first_12 @kc175_second_13 -42;
+    pos @kc175_first_12 @kc175_second_14 -30;
+    pos @kc175_first_12 @kc175_second_15 -40;
+    pos @kc175_first_12 @kc175_second_16 -35;
+    pos @kc175_first_12 @kc175_second_17 -51;
+    pos @kc175_first_12 @kc175_second_25 -28;
+    pos @kc175_first_13 @kc175_second_1 -90;
+    pos @kc175_first_13 @kc175_second_8 -31;
+    pos @kc175_first_14 @kc175_second_3 -27;
+    pos @kc175_first_14 @kc175_second_6 -68;
+    pos @kc175_first_14 @kc175_second_7 -21;
+    pos @kc175_first_14 @kc175_second_8 -57;
+    pos @kc175_first_14 @kc175_second_9 -73;
+    pos @kc175_first_14 @kc175_second_11 -81;
+    pos @kc175_first_14 @kc175_second_15 -27;
+    pos @kc175_first_14 @kc175_second_16 -27;
+    pos @kc175_first_14 @kc175_second_23 -55;
+    pos @kc175_first_15 @kc175_second_2 -28;
+    pos @kc175_first_15 @kc175_second_8 -21;
+    pos @kc175_first_15 @kc175_second_9 -23;
+    pos @kc175_first_15 @kc175_second_11 -25;
+    pos @kc175_first_15 @kc175_second_12 -48;
+    pos @kc175_first_16 @kc175_second_1 -124;
+    pos @kc175_first_16 @kc175_second_2 -66;
+    pos @kc175_first_16 @kc175_second_4 -66;
+    pos @kc175_first_16 @kc175_second_6 -47;
+    pos @kc175_first_16 @kc175_second_11 21;
+    pos @kc175_first_16 @kc175_second_12 -127;
+    pos @kc175_first_16 @kc175_second_13 -82;
+    pos @kc175_first_16 @kc175_second_14 -66;
+    pos @kc175_first_16 @kc175_second_15 -96;
+    pos @kc175_first_16 @kc175_second_16 -86;
+    pos @kc175_first_16 @kc175_second_17 -114;
+    pos @kc175_first_16 @kc175_second_19 -18;
+    pos @kc175_first_16 @kc175_second_20 -36;
+    pos @kc175_first_17 @kc175_second_2 -47;
+    pos @kc175_first_17 @kc175_second_3 -27;
+    pos @kc175_first_17 @kc175_second_5 -7;
+    pos @kc175_first_17 @kc175_second_6 -32;
+    pos @kc175_first_17 @kc175_second_12 -78;
+    pos @kc175_first_17 @kc175_second_13 -43;
+    pos @kc175_first_17 @kc175_second_15 -36;
+    pos @kc175_first_17 @kc175_second_16 -36;
+    pos @kc175_first_17 @kc175_second_17 -62;
+    pos @kc175_first_17 @kc175_second_25 -47;
+    pos @kc175_first_18 @kc175_second_1 -141;
+    pos @kc175_first_18 @kc175_second_2 -89;
+    pos @kc175_first_18 @kc175_second_3 -60;
+    pos @kc175_first_18 @kc175_second_4 -108;
+    pos @kc175_first_18 @kc175_second_6 -60;
+    pos @kc175_first_18 @kc175_second_12 -215;
+    pos @kc175_first_18 @kc175_second_13 -93;
+    pos @kc175_first_18 @kc175_second_14 -66;
+    pos @kc175_first_18 @kc175_second_15 -87;
+    pos @kc175_first_18 @kc175_second_16 -82;
+    pos @kc175_first_18 @kc175_second_17 -107;
+    pos @kc175_first_18 @kc175_second_18 -31;
+    pos @kc175_first_18 @kc175_second_19 -31;
+    pos @kc175_first_18 @kc175_second_20 -55;
+    pos @kc175_first_18 @kc175_second_23 -51;
+    pos @kc175_first_18 @kc175_second_25 -102;
+    pos @kc175_first_19 @kc175_second_3 -55;
+    pos @kc175_first_19 @kc175_second_6 -55;
+    pos @kc175_first_19 @kc175_second_15 -31;
+    pos @kc175_first_19 @kc175_second_16 -31;
+    pos @kc175_first_20 @kc175_second_1 -100;
+    pos @kc175_first_20 @kc175_second_2 -96;
+    pos @kc175_first_20 @kc175_second_3 -66;
+    pos @kc175_first_20 @kc175_second_4 -120;
+    pos @kc175_first_20 @kc175_second_6 -80;
+    pos @kc175_first_20 @kc175_second_12 -141;
+    pos @kc175_first_20 @kc175_second_13 -86;
+    pos @kc175_first_20 @kc175_second_14 -72;
+    pos @kc175_first_20 @kc175_second_15 -100;
+    pos @kc175_first_20 @kc175_second_16 -89;
+    pos @kc175_first_20 @kc175_second_17 -96;
+    pos @kc175_first_20 @kc175_second_18 -55;
+    pos @kc175_first_20 @kc175_second_19 -21;
+    pos @kc175_first_20 @kc175_second_20 -72;
+    pos @kc175_first_20 @kc175_second_21 -83;
+    pos @kc175_first_20 @kc175_second_23 -74;
+    pos @kc175_first_21 @kc175_second_2 -94;
+    pos @kc175_first_21 @kc175_second_12 -86;
+    pos @kc175_first_22 @kc175_second_15 -21;
+    pos @kc175_first_22 @kc175_second_19 -81;
+    pos @kc175_first_22 @kc175_second_20 -27;
+    pos @kc175_first_22 @kc175_second_21 -47;
+    pos @kc175_first_22 @kc175_second_23 -39;
+    pos @kc175_first_23 @kc175_second_19 -85;
+    pos @kc175_first_23 @kc175_second_21 -35;
+    pos @kc175_first_23 @kc175_second_22 -62;
+    pos @kc175_first_23 @kc175_second_23 -16;
+    pos @kc175_first_24 @kc175_second_20 -14;
+    pos @kc175_first_24 @kc175_second_23 -27;
+    pos @kc175_first_25 @kc175_second_13 -12;
+    pos @kc175_first_25 @kc175_second_14 -12;
+    pos @kc175_first_25 @kc175_second_15 -51;
+    pos @kc175_first_25 @kc175_second_16 -51;
+    pos @kc175_first_25 @kc175_second_19 -86;
+    pos @kc175_first_25 @kc175_second_21 -21;
+    pos @kc175_first_26 @kc175_second_1 -51;
+    pos @kc175_first_26 @kc175_second_15 -21;
+    pos @kc175_first_26 @kc175_second_17 -28;
+    pos @kc175_first_26 @kc175_second_19 -50;
+    pos @kc175_first_27 @kc175_second_1 -62;
+    pos @kc175_first_27 @kc175_second_13 -50;
+    pos @kc175_first_27 @kc175_second_14 -50;
+    pos @kc175_first_27 @kc175_second_15 -39;
+    pos @kc175_first_27 @kc175_second_16 -39;
+    pos @kc175_first_27 @kc175_second_17 -45;
+    pos @kc175_first_27 @kc175_second_19 -43;
+    pos @kc175_first_28 @kc175_second_15 -47;
+    pos @kc175_first_28 @kc175_second_16 -47;
+    pos @kc175_first_29 @kc175_second_1 -70;
+    pos @kc175_first_29 @kc175_second_13 -44;
+    pos @kc175_first_29 @kc175_second_14 -44;
+    pos @kc175_first_29 @kc175_second_15 -46;
+    pos @kc175_first_29 @kc175_second_16 -46;
+    pos @kc175_first_29 @kc175_second_17 -62;
+    pos @kc175_first_29 @kc175_second_25 -21;
+    pos @kc175_first_30 @kc175_second_2 -141;
+    pos @kc175_first_30 @kc175_second_4 -160;
+    pos @kc175_first_30 @kc175_second_12 -182;
 } kernHorizontalKerning;
 
 lookup kernPositioningforEnclosingCombiningMarks {
@@ -3030,15 +4027,148 @@ lookup kernPositioningforEnclosingCombiningMarks {
     pos \uniA641.short \uniA672  <313 78 295 0>;
 } kernPositioningforEnclosingCombiningMarks;
 
+lookup TitloPosition {
+  lookupflag 0;
+  markClass [\uniFE2E.titlo320h637 \uniFE26.titlo320h637 \uniFE2F.titlo320h637 \uniFE2E.titlo384h637 \uniFE26.titlo384h637 \uniFE2F.titlo384h637 \uniFE2E.titlo448h637 \uniFE26.titlo448h637 \uniFE2F.titlo448h637 \uniFE2E.titlo512h637 \uniFE26.titlo512h637 \uniFE2F.titlo512h637 \uniFE2E.titlo576h637 \uniFE26.titlo576h637 \uniFE2F.titlo576h637 \uniFE2E.titlo640h637 \uniFE26.titlo640h637 \uniFE2F.titlo640h637 \uniFE2E.titlo704h637 \uniFE26.titlo704h637 \uniFE2F.titlo704h637 \uniFE2E.titlo768h637 \uniFE26.titlo768h637 \uniFE2F.titlo768h637 \uniFE2E.titlo832h637 \uniFE26.titlo832h637 \uniFE2F.titlo832h637 \uniFE2E.titlo896h637 \uniFE26.titlo896h637 \uniFE2F.titlo896h637 \uniFE2E.titlo960h637 \uniFE26.titlo960h637 \uniFE2F.titlo960h637 \uniFE2E.titlo1024h637 \uniFE26.titlo1024h637 \uniFE2F.titlo1024h637 ] <anchor 0 -637> @SpanningTitlo;
+  markClass [\uniFE2E.titlo320h875 \uniFE26.titlo320h875 \uniFE2F.titlo320h875 \uniFE2E.titlo384h875 \uniFE26.titlo384h875 \uniFE2F.titlo384h875 \uniFE2E.titlo448h875 \uniFE26.titlo448h875 \uniFE2F.titlo448h875 \uniFE2E.titlo512h875 \uniFE26.titlo512h875 \uniFE2F.titlo512h875 \uniFE2E.titlo576h875 \uniFE26.titlo576h875 \uniFE2F.titlo576h875 \uniFE2E.titlo640h875 \uniFE26.titlo640h875 \uniFE2F.titlo640h875 \uniFE2E.titlo704h875 \uniFE26.titlo704h875 \uniFE2F.titlo704h875 \uniFE2E.titlo768h875 \uniFE26.titlo768h875 \uniFE2F.titlo768h875 \uniFE2E.titlo832h875 \uniFE26.titlo832h875 \uniFE2F.titlo832h875 \uniFE2E.titlo896h875 \uniFE26.titlo896h875 \uniFE2F.titlo896h875 \uniFE2E.titlo960h875 \uniFE26.titlo960h875 \uniFE2F.titlo960h875 \uniFE2E.titlo1024h875 \uniFE26.titlo1024h875 \uniFE2F.titlo1024h875 \uniFE2E.titlo1088h875 \uniFE26.titlo1088h875 \uniFE2F.titlo1088h875 \uniFE2E.titlo1152h875 \uniFE26.titlo1152h875 \uniFE2F.titlo1152h875 \uniFE2E.titlo1216h875 \uniFE26.titlo1216h875 \uniFE2F.titlo1216h875 \uniFE2E.titlo1344h875 \uniFE26.titlo1344h875 \uniFE2F.titlo1344h875 ] <anchor 0 -875> @SpanningTitlo;
+  markClass [\uniFE2E.titlo320h1080 \uniFE26.titlo320h1080 \uniFE2F.titlo320h1080 \uniFE2E.titlo384h1080 \uniFE26.titlo384h1080 \uniFE2F.titlo384h1080 \uniFE2E.titlo448h1080 \uniFE26.titlo448h1080 \uniFE2F.titlo448h1080 \uniFE2E.titlo512h1080 \uniFE26.titlo512h1080 \uniFE2F.titlo512h1080 \uniFE2E.titlo576h1080 \uniFE26.titlo576h1080 \uniFE2F.titlo576h1080 \uniFE2E.titlo640h1080 \uniFE26.titlo640h1080 \uniFE2F.titlo640h1080 \uniFE2E.titlo704h1080 \uniFE26.titlo704h1080 \uniFE2F.titlo704h1080 \uniFE2E.titlo768h1080 \uniFE26.titlo768h1080 \uniFE2F.titlo768h1080 \uniFE2E.titlo832h1080 \uniFE26.titlo832h1080 \uniFE2F.titlo832h1080 \uniFE2E.titlo896h1080 \uniFE26.titlo896h1080 \uniFE2F.titlo896h1080 \uniFE2E.titlo960h1080 \uniFE26.titlo960h1080 \uniFE2F.titlo960h1080 \uniFE2E.titlo1024h1080 \uniFE26.titlo1024h1080 \uniFE2F.titlo1024h1080 \uniFE2E.titlo1088h1080 \uniFE26.titlo1088h1080 \uniFE2F.titlo1088h1080 \uniFE2E.titlo1152h1080 \uniFE26.titlo1152h1080 \uniFE2F.titlo1152h1080 \uniFE2E.titlo1216h1080 \uniFE26.titlo1216h1080 \uniFE2F.titlo1216h1080 \uniFE2E.titlo1344h1080 \uniFE26.titlo1344h1080 \uniFE2F.titlo1344h1080 ] <anchor 0 -1080> @SpanningTitlo;
+  pos base [\uni0400 \afii10023 \afii10053 \afii10022 ] <anchor 328 0> mark @SpanningTitlo;
+  pos base [\afii10051 \afii10054 \afii10194 \afii10194.low ] <anchor 332 0> mark @SpanningTitlo;
+  pos base [\afii10052 \afii10020 \afii10050 ] <anchor 276 0> mark @SpanningTitlo;
+  pos base [\afii10055 \afii10056 ] <anchor 166 0> mark @SpanningTitlo;
+  pos base [\afii10057 ] <anchor 248 0> mark @SpanningTitlo;
+  pos base [\afii10058 \uniA667 ] <anchor 433 0> mark @SpanningTitlo;
+  pos base [\afii10059 ] <anchor 482 0> mark @SpanningTitlo;
+  pos base [\afii10060 ] <anchor 336 0> mark @SpanningTitlo;
+  pos base [\afii10061 \afii10028 \uniA65F ] <anchor 330 0> mark @SpanningTitlo;
+  pos base [\uni040D \afii10145 \afii10026 \afii10027 \afii10031 \afii10033 \afii10086 ] <anchor 351 0> mark @SpanningTitlo;
+  pos base [\afii10062 \afii10037 \afii10148 \uni0476 ] <anchor 372 0> mark @SpanningTitlo;
+  pos base [\afii10017 \uni04D0 ] <anchor 317 0> mark @SpanningTitlo;
+  pos base [\afii10018 ] <anchor 304 0> mark @SpanningTitlo;
+  pos base [\afii10019 ] <anchor 302 0> mark @SpanningTitlo;
+  pos base [\afii10021 ] <anchor 340 0> mark @SpanningTitlo;
+  pos base [\afii10024 \uni04C1 ] <anchor 464 0> mark @SpanningTitlo;
+  pos base [\afii10025 ] <anchor 344 0> mark @SpanningTitlo;
+  pos base [\afii10029 ] <anchor 307 0> mark @SpanningTitlo;
+  pos base [\afii10030 ] <anchor 478 0> mark @SpanningTitlo;
+  pos base [\afii10032 \uni0465 ] <anchor 342 0> mark @SpanningTitlo;
+  pos base [\afii10034 \uniA640 \uniA642 ] <anchor 297 0> mark @SpanningTitlo;
+  pos base [\afii10035 \uni0480 ] <anchor 345 0> mark @SpanningTitlo;
+  pos base [\afii10036 ] <anchor 354 0> mark @SpanningTitlo;
+  pos base [\afii10038 ] <anchor 427 0> mark @SpanningTitlo;
+  pos base [\afii10039 \uniA657 ] <anchor 346 0> mark @SpanningTitlo;
+  pos base [\afii10040 \uniA64A ] <anchor 363 0> mark @SpanningTitlo;
+  pos base [\afii10041 ] <anchor 315 0> mark @SpanningTitlo;
+  pos base [\afii10042 \afii10043 \afii10048 \uniA654 ] <anchor 486 0> mark @SpanningTitlo;
+  pos base [\afii10044 ] <anchor 404 0> mark @SpanningTitlo;
+  pos base [\afii10045 ] <anchor 454 0> mark @SpanningTitlo;
+  pos base [\afii10046 ] <anchor 298 0> mark @SpanningTitlo;
+  pos base [\afii10047 ] <anchor 350 0> mark @SpanningTitlo;
+  pos base [\afii10049 \uni0510 ] <anchor 322 0> mark @SpanningTitlo;
+  pos base [\afii10065 \uni04D1 \uni1C86 ] <anchor 234 0> mark @SpanningTitlo;
+  pos base [\afii10066 ] <anchor 242 0> mark @SpanningTitlo;
+  pos base [\afii10067 \afii10087 ] <anchor 243 0> mark @SpanningTitlo;
+  pos base [\afii10068 \afii10100 ] <anchor 223 0> mark @SpanningTitlo;
+  pos base [\afii10069 \uni1C81 ] <anchor 282 0> mark @SpanningTitlo;
+  pos base [\afii10070 \afii10083 \uni0450 \afii10071 ] <anchor 200 0> mark @SpanningTitlo;
+  pos base [\afii10072 \uni04C2 ] <anchor 376 0> mark @SpanningTitlo;
+  pos base [\afii10073 \afii10074 \afii10075 \afii10079 \afii10085 \uni045D \afii10110 \afii10196 \uni0477 ] <anchor 266 0> mark @SpanningTitlo;
+  pos base [\afii10076 \afii10109 ] <anchor 259 0> mark @SpanningTitlo;
+  pos base [\afii10077 ] <anchor 241 0> mark @SpanningTitlo;
+  pos base [\afii10078 ] <anchor 359 0> mark @SpanningTitlo;
+  pos base [\afii10080 \afii10101 ] <anchor 238 0> mark @SpanningTitlo;
+  pos base [\afii10081 \uniA661 ] <anchor 264 0> mark @SpanningTitlo;
+  pos base [\afii10082 \uniA641 \uniA643 \uniA641.short \uni1C80 ] <anchor 233 0> mark @SpanningTitlo;
+  pos base [\afii10084 ] <anchor 278 0> mark @SpanningTitlo;
+  pos base [\afii10088 ] <anchor 288 0> mark @SpanningTitlo;
+  pos base [\afii10089 \afii10099 ] <anchor 250 0> mark @SpanningTitlo;
+  pos base [\afii10090 \afii10091 \uni0479 \uni1C85 ] <anchor 407 0> mark @SpanningTitlo;
+  pos base [\afii10092 ] <anchor 320 0> mark @SpanningTitlo;
+  pos base [\afii10093 \afii10093.connecting ] <anchor 343 0> mark @SpanningTitlo;
+  pos base [\afii10094 \uniA669 ] <anchor 245 0> mark @SpanningTitlo;
+  pos base [\afii10095 ] <anchor 283 0> mark @SpanningTitlo;
+  pos base [\afii10096 \uniA655 ] <anchor 267 0> mark @SpanningTitlo;
+  pos base [\afii10097 ] <anchor 254 0> mark @SpanningTitlo;
+  pos base [\afii10102 ] <anchor 258 0> mark @SpanningTitlo;
+  pos base [\afii10103 \afii10104 \afii10103.dotaccent ] <anchor 130 0> mark @SpanningTitlo;
+  pos base [\afii10105 \uniA647 \afii10105.dotless ] <anchor 173 0> mark @SpanningTitlo;
+  pos base [\afii10106 \uni0461 \uni047F ] <anchor 361 0> mark @SpanningTitlo;
+  pos base [\afii10107 ] <anchor 380 0> mark @SpanningTitlo;
+  pos base [\afii10108 ] <anchor 253 0> mark @SpanningTitlo;
+  pos base [\afii10193 ] <anchor 271 0> mark @SpanningTitlo;
+  pos base [\uni0460 \afii10043.modern ] <anchor 503 0> mark @SpanningTitlo;
+  pos base [\afii10146 \uniA664 \afii10146.low ] <anchor 393 0> mark @SpanningTitlo;
+  pos base [\uni0464 ] <anchor 471 0> mark @SpanningTitlo;
+  pos base [\uni0466 \uniA658 ] <anchor 416 0> mark @SpanningTitlo;
+  pos base [\uni0467 \uniA659 ] <anchor 327 0> mark @SpanningTitlo;
+  pos base [\uni0468 \uniA65C ] <anchor 570 0> mark @SpanningTitlo;
+  pos base [\uni0469 \uniA65D ] <anchor 435 0> mark @SpanningTitlo;
+  pos base [\uni046A ] <anchor 450 0> mark @SpanningTitlo;
+  pos base [\uni046B \uniA65B \uniA660 ] <anchor 352 0> mark @SpanningTitlo;
+  pos base [\uni046C \uni0478 \uni047C \uniA64C ] <anchor 601 0> mark @SpanningTitlo;
+  pos base [\uni046D \uni04A4 ] <anchor 461 0> mark @SpanningTitlo;
+  pos base [\uni046E ] <anchor 323 0> mark @SpanningTitlo;
+  pos base [\uni046F ] <anchor 270 0> mark @SpanningTitlo;
+  pos base [\uni0470 ] <anchor 439 0> mark @SpanningTitlo;
+  pos base [\uni0471 \afii10194.anchor \afii10194.lowanchor \afii10041.old ] <anchor 358 0> mark @SpanningTitlo;
+  pos base [\afii10147 ] <anchor 321 0> mark @SpanningTitlo;
+  pos base [\afii10195 ] <anchor 306 0> mark @SpanningTitlo;
+  pos base [\uni047A \uniA66A \uniA69A ] <anchor 541 0> mark @SpanningTitlo;
+  pos base [\uni047B \uniA66B \uniA69B ] <anchor 388 0> mark @SpanningTitlo;
+  pos base [\uni047D ] <anchor 572 0> mark @SpanningTitlo;
+  pos base [\uni047E \uni0460.alt ] <anchor 490 0> mark @SpanningTitlo;
+  pos base [\uni0481 ] <anchor 285 0> mark @SpanningTitlo;
+  pos base [\afii10098 ] <anchor 214 0> mark @SpanningTitlo;
+  pos base [\uni04A5 ] <anchor 347 0> mark @SpanningTitlo;
+  pos base [\uni0511 ] <anchor 224 0> mark @SpanningTitlo;
+  pos base [\uniA644 ] <anchor 313 0> mark @SpanningTitlo;
+  pos base [\uniA645 ] <anchor 247 0> mark @SpanningTitlo;
+  pos base [\uniA646 \uni1C87 ] <anchor 229 0> mark @SpanningTitlo;
+  pos base [\uniA648 ] <anchor 386 0> mark @SpanningTitlo;
+  pos base [\uniA649 ] <anchor 294 0> mark @SpanningTitlo;
+  pos base [\uniA64B \uniA64B.low ] <anchor 239 0> mark @SpanningTitlo;
+  pos base [\uniA64D ] <anchor 483 0> mark @SpanningTitlo;
+  pos base [\uniA64E ] <anchor 368 0> mark @SpanningTitlo;
+  pos base [\uniA64F ] <anchor 293 0> mark @SpanningTitlo;
+  pos base [\uniA650 ] <anchor 560 0> mark @SpanningTitlo;
+  pos base [\uniA651 \uniA651.connecting ] <anchor 418 0> mark @SpanningTitlo;
+  pos base [\uniA652 ] <anchor 542 0> mark @SpanningTitlo;
+  pos base [\uniA653 \uniA653.low ] <anchor 424 0> mark @SpanningTitlo;
+  pos base [\uniA656 ] <anchor 463 0> mark @SpanningTitlo;
+  pos base [\uniA65A ] <anchor 488 0> mark @SpanningTitlo;
+  pos base [\uniA65E ] <anchor 458 0> mark @SpanningTitlo;
+  pos base [\uniA662 ] <anchor 371 0> mark @SpanningTitlo;
+  pos base [\uniA663 ] <anchor 319 0> mark @SpanningTitlo;
+  pos base [\uniA665 ] <anchor 308 0> mark @SpanningTitlo;
+  pos base [\uniA666 ] <anchor 564 0> mark @SpanningTitlo;
+  pos base [\uniA668 ] <anchor 398 0> mark @SpanningTitlo;
+  pos base [\uniA66C \uni0478.cap ] <anchor 664 0> mark @SpanningTitlo;
+  pos base [\uniA66D ] <anchor 426 0> mark @SpanningTitlo;
+  pos base [\uniA66E ] <anchor 531 0> mark @SpanningTitlo;
+  pos base [\uniA67F ] <anchor 157 0> mark @SpanningTitlo;
+  pos base [\uniA698 ] <anchor 552 0> mark @SpanningTitlo;
+  pos base [\uniA699 ] <anchor 400 0> mark @SpanningTitlo;
+  pos base [\uni047E_gravecomb ] <anchor 495 0> mark @SpanningTitlo;
+  pos base [\uni047E_acutecomb ] <anchor 469 0> mark @SpanningTitlo;
+  pos base [\afii10091.modern ] <anchor 431 0> mark @SpanningTitlo;
+  pos base [\uni1C82 \uni1C88 ] <anchor 154 0> mark @SpanningTitlo;
+  pos base [\afii10089.old ] <anchor 257 0> mark @SpanningTitlo;
+  pos base [\uni1C83 ] <anchor 279 0> mark @SpanningTitlo;
+  pos base [\uni1C84 ] <anchor 192 0> mark @SpanningTitlo;
+  pos base [\uniA69C \uniA69D ] <anchor 185 0> mark @SpanningTitlo;
+} TitloPosition;
+
 feature mark {
 
  script DFLT;
      language dflt ;
       lookup markCombiningMarkPositioning;
+      lookup TitloPosition;
 
  script cyrl;
      language dflt ;
       lookup markCombiningMarkPositioning;
+      lookup TitloPosition;
 
  script latn;
      language dflt ;
@@ -3210,7 +4340,52 @@ feature kern {
 	\circumflexcmb.high \uniA66F.large \uni0487.narrow \uni2DE3.small 
 	\uni2DE4.small \uni2DE5.small \uni2DE8.small \uni2DEE.small \uni0487.wide 
 	\uniA69E \uniA69E_uni0487 \uniFE2E \uniFE2F \uniFE26 \uni0486_0311 \uni1DC0 
-	\uni1DC1 \uF0023 \caron.alt ];
+	\uni1DC1 \uF0023 \caron.alt \uniFE2E.titlo320h637 \uniFE26.titlo320h637 
+	\uniFE2F.titlo320h637 \uniFE2E.titlo320h875 \uniFE26.titlo320h875 
+	\uniFE2F.titlo320h875 \uniFE2E.titlo320h1080 \uniFE26.titlo320h1080 
+	\uniFE2F.titlo320h1080 \uniFE2E.titlo384h637 \uniFE26.titlo384h637 
+	\uniFE2F.titlo384h637 \uniFE2E.titlo384h875 \uniFE26.titlo384h875 
+	\uniFE2F.titlo384h875 \uniFE2E.titlo384h1080 \uniFE26.titlo384h1080 
+	\uniFE2F.titlo384h1080 \uniFE2E.titlo448h637 \uniFE26.titlo448h637 
+	\uniFE2F.titlo448h637 \uniFE2E.titlo448h875 \uniFE26.titlo448h875 
+	\uniFE2F.titlo448h875 \uniFE2E.titlo448h1080 \uniFE26.titlo448h1080 
+	\uniFE2F.titlo448h1080 \uniFE2E.titlo512h637 \uniFE26.titlo512h637 
+	\uniFE2F.titlo512h637 \uniFE2E.titlo512h875 \uniFE26.titlo512h875 
+	\uniFE2F.titlo512h875 \uniFE2E.titlo512h1080 \uniFE26.titlo512h1080 
+	\uniFE2F.titlo512h1080 \uniFE2E.titlo576h637 \uniFE26.titlo576h637 
+	\uniFE2F.titlo576h637 \uniFE2E.titlo576h875 \uniFE26.titlo576h875 
+	\uniFE2F.titlo576h875 \uniFE2E.titlo576h1080 \uniFE26.titlo576h1080 
+	\uniFE2F.titlo576h1080 \uniFE2E.titlo640h637 \uniFE26.titlo640h637 
+	\uniFE2F.titlo640h637 \uniFE2E.titlo640h875 \uniFE26.titlo640h875 
+	\uniFE2F.titlo640h875 \uniFE2E.titlo640h1080 \uniFE26.titlo640h1080 
+	\uniFE2F.titlo640h1080 \uniFE2E.titlo704h637 \uniFE26.titlo704h637 
+	\uniFE2F.titlo704h637 \uniFE2E.titlo704h875 \uniFE26.titlo704h875 
+	\uniFE2F.titlo704h875 \uniFE2E.titlo704h1080 \uniFE26.titlo704h1080 
+	\uniFE2F.titlo704h1080 \uniFE2E.titlo768h637 \uniFE26.titlo768h637 
+	\uniFE2F.titlo768h637 \uniFE2E.titlo768h875 \uniFE26.titlo768h875 
+	\uniFE2F.titlo768h875 \uniFE2E.titlo768h1080 \uniFE26.titlo768h1080 
+	\uniFE2F.titlo768h1080 \uniFE2E.titlo832h637 \uniFE26.titlo832h637 
+	\uniFE2F.titlo832h637 \uniFE2E.titlo832h875 \uniFE26.titlo832h875 
+	\uniFE2F.titlo832h875 \uniFE2E.titlo832h1080 \uniFE26.titlo832h1080 
+	\uniFE2F.titlo832h1080 \uniFE2E.titlo896h637 \uniFE26.titlo896h637 
+	\uniFE2F.titlo896h637 \uniFE2E.titlo896h875 \uniFE26.titlo896h875 
+	\uniFE2F.titlo896h875 \uniFE2E.titlo896h1080 \uniFE26.titlo896h1080 
+	\uniFE2F.titlo896h1080 \uniFE2E.titlo960h637 \uniFE26.titlo960h637 
+	\uniFE2F.titlo960h637 \uniFE2E.titlo960h875 \uniFE26.titlo960h875 
+	\uniFE2F.titlo960h875 \uniFE2E.titlo960h1080 \uniFE26.titlo960h1080 
+	\uniFE2F.titlo960h1080 \uniFE2E.titlo1024h637 \uniFE26.titlo1024h637 
+	\uniFE2F.titlo1024h637 \uniFE2E.titlo1024h875 \uniFE26.titlo1024h875 
+	\uniFE2F.titlo1024h875 \uniFE2E.titlo1024h1080 \uniFE26.titlo1024h1080 
+	\uniFE2F.titlo1024h1080 \uniFE2E.titlo1088h875 \uniFE26.titlo1088h875 
+	\uniFE2F.titlo1088h875 \uniFE2E.titlo1088h1080 \uniFE26.titlo1088h1080 
+	\uniFE2F.titlo1088h1080 \uniFE2E.titlo1152h875 \uniFE26.titlo1152h875 
+	\uniFE2F.titlo1152h875 \uniFE2E.titlo1152h1080 \uniFE26.titlo1152h1080 
+	\uniFE2F.titlo1152h1080 \uniFE2E.titlo1216h875 \uniFE26.titlo1216h875 
+	\uniFE2F.titlo1216h875 \uniFE2E.titlo1216h1080 \uniFE26.titlo1216h1080 
+	\uniFE2F.titlo1216h1080 \uniFE2E.titlo1344h875 \uniFE26.titlo1344h875 
+	\uniFE2F.titlo1344h875 \uniFE2E.titlo1344h1080 \uniFE26.titlo1344h1080 
+	\uniFE2F.titlo1344h1080 \uniFE2E.titloActive \uniFE26.titloActive 
+	\uniFE2F.titloActive \uniFE26.titloPending ];
 @GDEF_Component = [\periodcentered.cat \afii10105.dotless ];
 
 table GDEF {

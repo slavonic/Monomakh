@@ -13,7 +13,7 @@
     <key>versionMajor</key>
     <integer>1</integer>
     <key>versionMinor</key>
-    <integer>200</integer>
+    <integer>201</integer>
     <key>copyright</key>
     <string>Copyright 2025 The Monomakh Project Authors (https://github.com/slavonic/Monomakh/)</string>
     <key>unitsPerEm</key>
@@ -37,7 +37,7 @@
     <key>openTypeNameLicenseURL</key>
     <string>https://scripts.sil.org/ofl</string>
     <key>openTypeNameVersion</key>
-    <string>Version 1.200</string>
+    <string>Version 1.201</string>
     <key>openTypeOS2Panose</key>
     <array>
       <integer>2</integer>
@@ -75,7 +75,7 @@
     <key>openTypeOS2TypoLineGap</key>
     <integer>0</integer>
     <key>openTypeOS2WinAscent</key>
-    <integer>984</integer>
+    <integer>1189</integer>
     <key>openTypeOS2WinDescent</key>
     <integer>334</integer>
     <key>postscriptFontName</key>

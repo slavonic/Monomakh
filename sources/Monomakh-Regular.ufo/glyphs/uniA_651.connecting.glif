@@ -2,6 +2,7 @@
 <glyph name="uniA651.connecting" format="2">
   <advance width="837"/>
   <unicode hex="E46A"/>
+  <anchor x="418" y="0" name="SpanningTitlo"/>
   <anchor x="440" y="530" name="Top"/>
   <anchor x="439" y="537" name="CyrMark"/>
   <anchor x="439" y="547" name="Grave"/>

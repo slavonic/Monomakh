@@ -2,6 +2,7 @@
 <glyph name="afii10075" format="2">
   <advance width="532"/>
   <unicode hex="0439"/>
+  <anchor x="266" y="0" name="SpanningTitlo"/>
   <outline>
     <component base="cyrbreve" xOffset="51"/>
     <component base="afii10074"/>

@@ -2,6 +2,7 @@
 <glyph name="afii10081" format="2">
   <advance width="528"/>
   <unicode hex="043F"/>
+  <anchor x="264" y="0" name="SpanningTitlo"/>
   <anchor x="264" y="536" name="Top"/>
   <anchor x="359" y="518" name="Yerik"/>
   <anchor x="264" y="537" name="CyrMark"/>

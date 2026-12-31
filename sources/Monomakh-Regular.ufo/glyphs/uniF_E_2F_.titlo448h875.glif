@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="uniFE2F.titlo448h875" format="2">
+  <advance width="0"/>
+  <anchor x="0" y="-875" name="_SpanningTitlo"/>
+  <outline>
+    <component base="uniFE2F.titlo448h637"/>
+  </outline>
+</glyph>

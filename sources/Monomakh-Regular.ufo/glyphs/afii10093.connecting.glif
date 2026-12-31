@@ -2,6 +2,7 @@
 <glyph name="afii10093.connecting" format="2">
   <advance width="686"/>
   <unicode hex="E477"/>
+  <anchor x="343" y="0" name="SpanningTitlo"/>
   <anchor x="347" y="536" name="Top"/>
   <anchor x="346" y="557" name="Acute"/>
   <anchor x="346" y="547" name="Grave"/>

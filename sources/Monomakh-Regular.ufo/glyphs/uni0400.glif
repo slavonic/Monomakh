@@ -2,6 +2,7 @@
 <glyph name="uni0400" format="2">
   <advance width="657"/>
   <unicode hex="0400"/>
+  <anchor x="328" y="0" name="SpanningTitlo"/>
   <outline>
     <component base="Grave" xOffset="131"/>
     <component base="afii10022"/>
