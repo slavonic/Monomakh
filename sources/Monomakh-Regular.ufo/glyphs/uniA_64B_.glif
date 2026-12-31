@@ -2,6 +2,7 @@
 <glyph name="uniA64B" format="2">
   <advance width="479"/>
   <unicode hex="A64B"/>
+  <anchor x="239" y="0" name="SpanningTitlo"/>
   <outline>
     <contour>
       <point x="27" y="465" type="curve" smooth="yes"/>

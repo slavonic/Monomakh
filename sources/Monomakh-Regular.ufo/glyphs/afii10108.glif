@@ -2,6 +2,7 @@
 <glyph name="afii10108" format="2">
   <advance width="507"/>
   <unicode hex="045B"/>
+  <anchor x="253" y="0" name="SpanningTitlo"/>
   <outline>
     <contour>
       <point x="-2" y="574" type="curve" smooth="yes"/>

@@ -2,6 +2,7 @@
 <glyph name="uniA65B" format="2">
   <advance width="705"/>
   <unicode hex="A65B"/>
+  <anchor x="352" y="0" name="SpanningTitlo"/>
   <anchor x="354" y="548" name="Top"/>
   <anchor x="519" y="518" name="Yerik"/>
   <anchor x="354" y="537" name="CyrMark"/>

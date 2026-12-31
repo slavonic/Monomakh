@@ -2,6 +2,7 @@
 <glyph name="uni0471" format="2">
   <advance width="716"/>
   <unicode hex="0471"/>
+  <anchor x="358" y="0" name="SpanningTitlo"/>
   <anchor x="351" y="672" name="Top"/>
   <anchor x="867" y="537" name="DblMark"/>
   <anchor x="576" y="518" name="Yerik"/>

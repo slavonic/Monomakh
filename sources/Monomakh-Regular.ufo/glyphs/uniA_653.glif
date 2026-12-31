@@ -2,6 +2,7 @@
 <glyph name="uniA653" format="2">
   <advance width="849"/>
   <unicode hex="A653"/>
+  <anchor x="424" y="0" name="SpanningTitlo"/>
   <anchor x="487" y="786" name="Top"/>
   <anchor x="493" y="750" name="Kamora"/>
   <anchor x="367" y="547" name="Grave"/>

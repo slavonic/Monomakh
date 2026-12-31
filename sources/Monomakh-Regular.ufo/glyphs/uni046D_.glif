@@ -2,6 +2,7 @@
 <glyph name="uni046D" format="2">
   <advance width="923"/>
   <unicode hex="046D"/>
+  <anchor x="461" y="0" name="SpanningTitlo"/>
   <anchor x="464" y="548" name="Top"/>
   <anchor x="684" y="518" name="Yerik"/>
   <anchor x="465" y="537" name="CyrMark"/>

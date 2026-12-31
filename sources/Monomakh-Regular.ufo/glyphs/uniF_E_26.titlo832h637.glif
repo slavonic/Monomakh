@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="uniFE26.titlo832h637" format="2">
+  <advance width="0"/>
+  <anchor x="0" y="-637" name="_SpanningTitlo"/>
+  <outline>
+    <contour>
+      <point x="-424" y="0" type="line" smooth="yes"/>
+      <point x="-424" y="32" type="line" smooth="yes"/>
+      <point x="424" y="32" type="line" smooth="yes"/>
+      <point x="424" y="0" type="line" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

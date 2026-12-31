@@ -2,6 +2,7 @@
 <glyph name="uni047E_acutecomb" format="2">
   <advance width="938"/>
   <unicode hex="E92A"/>
+  <anchor x="469" y="0" name="SpanningTitlo"/>
   <outline>
     <component base="uni047E" xOffset="-20"/>
     <component base="Acute" xOffset="590"/>

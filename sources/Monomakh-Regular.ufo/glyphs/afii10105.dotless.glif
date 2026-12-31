@@ -2,6 +2,7 @@
 <glyph name="afii10105.dotless" format="2">
   <advance width="347"/>
   <unicode hex="E0F5"/>
+  <anchor x="173" y="0" name="SpanningTitlo"/>
   <anchor x="217" y="538" name="Top"/>
   <anchor x="245" y="518" name="Yerik"/>
   <anchor x="217" y="557" name="Acute"/>
